@@ -1,8 +1,8 @@
 ---
 slug: tarifas-bancarias-indevidas
-titulo: Tarifas bancárias indevidas: como identificar e reaver | Êxito Advogados
+titulo: Tarifas bancárias indevidas: como identificar e reaver
 h1: Tarifas bancárias: o que o banco não pode cobrar de você
-descricao: Os serviços essenciais que são gratuitos por norma do Conselho Monetário Nacional, a cesta de serviços que ninguém contratou, seguros e capitalizações embutidos e como pedir a devolução em dobro.
+descricao: Os serviços essenciais que são gratuitos por norma do Conselho Monetário Nacional, a cesta de serviços que ninguém contratou.
 resumo: Toda conta corrente tem um pacote de serviços gratuitos garantido por norma. Quem paga uma cesta mensal que nunca escolheu está pagando por algo que poderia não existir — e pode reaver.
 eyebrow: Financeiro
 area: financeiro

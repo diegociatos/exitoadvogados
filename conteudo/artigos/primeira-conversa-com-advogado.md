@@ -1,8 +1,8 @@
 ---
 slug: primeira-conversa-com-advogado
-titulo: O que levar na primeira conversa com um advogado | Êxito Advogados
+titulo: O que levar na primeira conversa com um advogado
 h1: O que separar antes da primeira conversa com um advogado
-descricao: Os documentos que fazem diferença em cada tipo de caso, as perguntas que vale fazer ao advogado, o que esperar de uma análise honesta e os sinais de alerta que indicam quando desconfiar.
+descricao: Os documentos que fazem diferença em cada tipo de caso, as perguntas que vale fazer ao advogado.
 resumo: A diferença entre uma primeira conversa produtiva e uma inconclusiva quase sempre está no material que a pessoa levou. Esta é a lista, por tipo de caso — e as perguntas que você deveria fazer.
 eyebrow: Orientação
 area: consumidor

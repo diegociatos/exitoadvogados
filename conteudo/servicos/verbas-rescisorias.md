@@ -1,9 +1,9 @@
 ---
 slug: verbas-rescisorias
 area: trabalho
-titulo: Verbas Rescisórias Não Pagas: o que cobrar e em quanto tempo | Êxito Advogados
+titulo: Verbas Rescisórias Não Pagas: o que cobrar e em quanto tempo
 h1: Verbas Rescisórias
-descricao: Rescisão paga a menor, fora do prazo ou não paga. Saiba o que entra no cálculo, qual é o prazo de pagamento, quais multas a empresa deve e até quando você pode cobrar.
+descricao: Rescisão paga a menor, fora do prazo ou não paga. Saiba o que entra no cálculo, qual é o prazo de pagamento.
 resumo_card: Rescisão atrasada, paga a menor ou não paga, com as multas legais.
 intro: A empresa tem dez dias, a partir do fim do contrato, para pagar tudo. Passou disso, ela deve uma multa de um salário — além do que ficou pendente.
 foto: equipe-trabalhando

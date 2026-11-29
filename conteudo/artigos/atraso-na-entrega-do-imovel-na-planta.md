@@ -1,8 +1,8 @@
 ---
 slug: atraso-na-entrega-do-imovel-na-planta
-titulo: Atraso na entrega do imóvel na planta: o que cobrar | Êxito Advogados
+titulo: Atraso na entrega do imóvel na planta: o que cobrar
 h1: A construtora atrasou a entrega do imóvel. O que dá para cobrar?
-descricao: A tolerância de 180 dias, a indenização mensal pelo atraso, os aluguéis que podem ser cobrados, os limites de retenção no distrato e a cobrança indevida de condomínio antes das chaves.
+descricao: A tolerância de 180 dias, a indenização mensal pelo atraso, os aluguéis que podem ser cobrados.
 resumo: Depois dos 180 dias de tolerância, o atraso deixa de ser risco do negócio e passa a ser dívida da construtora. E o comprador escolhe: continuar com indenização mensal, ou desfazer o contrato e receber tudo de volta.
 eyebrow: Patrimônio
 area: patrimonio

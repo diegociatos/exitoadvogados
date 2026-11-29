@@ -2,7 +2,7 @@
 slug: assedio-moral-como-provar
 titulo: Assédio moral no trabalho: como provar | Êxito Advogados
 h1: Assédio moral no trabalho: como reunir prova antes de sair da empresa
-descricao: O que caracteriza assédio moral, as formas mais comuns, como montar a prova enquanto ainda se está na empresa, se a gravação é permitida e quais são as saídas — indenização, rescisão indireta e doença ocupacional.
+descricao: O que caracteriza assédio moral, as formas mais comuns, como montar a prova enquanto ainda se está na empresa.
 resumo: Assédio moral quase sempre é provado por quem guardou material no meio da situação, não depois. Quem sai da empresa primeiro e procura ajuda depois costuma descobrir que perdeu acesso à prova.
 eyebrow: Direitos do Trabalhador
 area: trabalho

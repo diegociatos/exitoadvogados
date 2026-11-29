@@ -1,9 +1,9 @@
 ---
 slug: acidente-de-trabalho
 area: trabalho
-titulo: Acidente de Trabalho e Doença Ocupacional: estabilidade e indenização | Êxito Advogados
+titulo: Acidente de Trabalho: estabilidade, CAT e indenização
 h1: Acidente de Trabalho
-descricao: Acidente no trabalho, no trajeto ou doença causada pela função. Entenda a estabilidade de 12 meses, a emissão da CAT, o auxílio-doença acidentário e a indenização contra o empregador.
+descricao: Acidente no trabalho, no trajeto ou doença causada pela função. Entenda a estabilidade de 12 meses, a emissão da CAT.
 resumo_card: Estabilidade, CAT, benefício acidentário e indenização do empregador.
 intro: Um acidente de trabalho gera direitos em duas frentes ao mesmo tempo: perante o INSS e perante o empregador. A maioria das pessoas só conhece a primeira.
 foto: planejamento-cliente

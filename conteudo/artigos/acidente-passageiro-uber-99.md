@@ -1,8 +1,8 @@
 ---
 slug: acidente-passageiro-uber-99
-titulo: Acidente como passageiro de Uber ou 99: o que fazer | Êxito Advogados
+titulo: Acidente como passageiro de Uber ou 99: o que fazer
 h1: Me acidentei como passageiro de Uber ou 99. O que fazer?
-descricao: Quem responde pelo acidente em corrida de aplicativo, como acionar o seguro da plataforma, o que pode ser indenizado e por que o print da corrida é a prova mais importante.
+descricao: Quem responde pelo acidente em corrida de aplicativo, como acionar o seguro da plataforma, o que pode ser indenizado e por que o print da corrida é a prova.
 resumo: Como passageiro, você contratou um transporte — e quem transporta tem obrigação de entregar você inteiro no destino. Isso muda tudo na hora de cobrar, e o print da corrida é o documento que sustenta o caso.
 eyebrow: Indenizações
 area: indenizacoes

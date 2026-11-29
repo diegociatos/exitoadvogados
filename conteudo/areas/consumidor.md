@@ -1,8 +1,8 @@
 ---
 slug: consumidor
-titulo: Advogado do Consumidor em BH: nome sujo, golpes, voos e dívidas | Êxito Advogados
+titulo: Advogado do Consumidor em BH: nome sujo, golpes e voos
 h1: Direito do Consumidor
-descricao: Nome negativado indevidamente, superendividamento, golpe do Pix e fraude bancária, voo atrasado ou cancelado e produto com defeito. Orientação para quem foi lesado por empresa, banco ou companhia aérea.
+descricao: Nome negativado indevidamente, superendividamento, golpe do Pix e fraude bancária, voo atrasado ou cancelado e produto com defeito.
 intro: Na relação de consumo, a lei parte do princípio de que você é a parte mais fraca. Isso muda quem precisa provar o quê — e quase sempre joga o ônus para a empresa.
 extras: direito-consumidor-premium=Consumo de Alto Valor
 foto: atendimento-cliente

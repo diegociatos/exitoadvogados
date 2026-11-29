@@ -2,7 +2,7 @@
 slug: inss-negou-beneficio-o-que-fazer
 titulo: INSS negou meu benefício: o que fazer | Êxito Advogados
 h1: O INSS negou meu benefício. O que fazer agora?
-descricao: Aposentadoria, auxílio por incapacidade ou BPC negados pelo INSS. Entenda os motivos mais comuns, a diferença entre recurso administrativo e ação judicial, os prazos e como recuperar os valores atrasados.
+descricao: Aposentadoria, auxílio por incapacidade ou BPC negados pelo INSS. Entenda os motivos mais comuns, a diferença entre recurso administrativo e ação judicial.
 resumo: Uma negativa do INSS não é a palavra final. Há dois caminhos para revertê-la — o recurso administrativo e a Justiça Federal — e os atrasados podem ser recuperados desde a data do pedido original.
 eyebrow: Previdência
 area: previdencia

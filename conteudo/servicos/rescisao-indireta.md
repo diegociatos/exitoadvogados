@@ -1,9 +1,9 @@
 ---
 slug: rescisao-indireta
 area: trabalho
-titulo: Rescisão Indireta: sair da empresa sem perder direitos | Êxito Advogados
+titulo: Rescisão Indireta: sair da empresa sem perder direitos
 h1: Rescisão Indireta
-descricao: Salário atrasado, FGTS não depositado, assédio, desvio de função ou trabalho perigoso. Entenda quando você pode encerrar o contrato por falta grave do empregador e receber tudo como se tivesse sido demitido.
+descricao: Salário atrasado, FGTS não depositado, assédio, desvio de função ou trabalho perigoso. Entenda quando você pode encerrar o contrato por falta grave do.
 resumo_card: Encerrar o contrato por falta grave da empresa, com todas as verbas.
 intro: Pedir demissão faz você perder a multa de 40%, o saque do FGTS e o seguro-desemprego. Quando a falta grave é da empresa, existe outro caminho: a rescisão indireta, a "justa causa do empregador".
 foto: reuniao-interna

@@ -1,8 +1,8 @@
 ---
 slug: descontos-associacao-beneficio-inss
-titulo: Descontos de associação no INSS: como pedir a devolução | Êxito Advogados
+titulo: Descontos de associação no INSS: como pedir a devolução
 h1: Descontos de associação no benefício do INSS: o que fazer agora
-descricao: O prazo do ressarcimento administrativo acabou e muita gente ficou de fora. Entenda a Lei 15.327/2026, como conferir se você foi descontado, o que fazer se não recebeu de volta e quando cabe devolução em dobro e dano moral.
+descricao: O prazo do ressarcimento administrativo acabou e muita gente ficou de fora. Entenda a Lei 15.327/2026, como conferir se você foi descontado.
 resumo: Milhões de aposentados foram descontados por associações que nunca autorizaram. O INSS devolveu bilhões — mas quem perdeu o prazo, recebeu a menos ou nem apareceu na lista ainda tem caminho, e ele agora é judicial.
 eyebrow: Financeiro
 area: financeiro

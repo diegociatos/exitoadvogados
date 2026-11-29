@@ -1,8 +1,8 @@
 ---
 slug: demitido-sem-justa-causa-direitos
-titulo: Fui demitido sem justa causa: o que tenho direito a receber | Êxito Advogados
+titulo: Fui demitido sem justa causa: o que tenho direito a receber
 h1: Fui demitido sem justa causa. O que eu tenho direito a receber?
-descricao: Lista completa das verbas da demissão sem justa causa, como calcular o aviso prévio proporcional, o prazo de dez dias, a multa de 40% do FGTS, o seguro-desemprego e as estabilidades que tornam a demissão nula.
+descricao: Lista completa das verbas da demissão sem justa causa, como calcular o aviso prévio proporcional, o prazo de dez dias, a multa de 40% do FGTS.
 resumo: Saldo de salário, aviso prévio proporcional, férias, 13º, multa do FGTS e seguro-desemprego — e o prazo de dez dias que, se descumprido, gera mais uma multa. Um roteiro para conferir a rescisão antes de assinar.
 eyebrow: Direitos do Trabalhador
 area: trabalho

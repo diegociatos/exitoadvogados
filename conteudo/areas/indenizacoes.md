@@ -1,8 +1,8 @@
 ---
 slug: indenizacoes
-titulo: Advogado de Indenização em BH: acidentes, concessionárias e danos | Êxito Advogados
+titulo: Advogado de Indenização em BH: acidentes e danos
 h1: Indenizações
-descricao: Acidentes em Uber, 99 e aplicativos, cobranças e multas da CEMIG e da COPASA, equipamentos queimados por oscilação de energia e erro médico. Reparação de danos materiais, morais e estéticos.
+descricao: Acidentes em Uber, 99 e aplicativos, cobranças e multas da CEMIG e da COPASA, equipamentos queimados por oscilação de energia e erro médico.
 intro: Quem causa um dano responde por ele — e empresas que prestam serviço público, como as concessionárias de energia e de água, respondem mesmo sem culpa. O ponto decisivo é a prova do que você perdeu.
 foto: equipe-trabalhando
 extras: acidentes-apps=Acidentes em Uber, 99 e Aplicativos, multas-cemig-copasa=Multas CEMIG e COPASA, danos-eletricos=Danos Elétricos e Energia, erro-medico=Erro Médico

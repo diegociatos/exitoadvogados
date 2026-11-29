@@ -1,9 +1,9 @@
 ---
 slug: superendividamento
 area: consumidor
-titulo: Superendividamento: como renegociar todas as dívidas pela Lei 14.181 | Êxito Advogados
+titulo: Superendividamento: renegociar dívidas pela Lei 14.181
 h1: Superendividamento
-descricao: Quando as dívidas comprometem o mínimo para viver, a Lei do Superendividamento permite reunir credores e montar um plano de pagamento de até cinco anos. Entenda quem pode usar e como funciona.
+descricao: Quando as dívidas comprometem o mínimo para viver, a Lei do Superendividamento permite reunir credores e montar um plano de pagamento de até cinco anos.
 resumo_card: Plano único de pagamento de até cinco anos, preservando o mínimo para viver.
 intro: Se o salário acaba antes do mês por causa de parcelas, você pode estar superendividado no sentido da lei. E a lei, desde 2021, obriga os credores a sentar à mesa.
 foto: planejamento-cliente

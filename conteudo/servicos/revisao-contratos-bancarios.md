@@ -1,9 +1,9 @@
 ---
 slug: revisao-contratos-bancarios
 area: financeiro
-titulo: Revisão de Contrato Bancário e Financiamento: juros abusivos | Êxito Advogados
+titulo: Revisão de Contrato Bancário e Financiamento: juros abusivos
 h1: Revisão de Contratos Bancários
-descricao: Juros acima da média de mercado, tarifas proibidas, seguro embutido e encargos cumulados em financiamentos e empréstimos. Entenda o que pode ser revisto, o que os tribunais consideram abusivo e o que não adianta discutir.
+descricao: Juros acima da média de mercado, tarifas proibidas, seguro embutido e encargos cumulados em financiamentos e empréstimos.
 resumo_card: Juros acima da média, tarifas proibidas e seguro embutido.
 intro: Nem todo juro alto é ilegal — mas juros muito acima da média de mercado, tarifas proibidas e seguros embutidos sem escolha podem ser revistos e devolvidos. A diferença está nos detalhes do contrato.
 foto: planejamento-cliente

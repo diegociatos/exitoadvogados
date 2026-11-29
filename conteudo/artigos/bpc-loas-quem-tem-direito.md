@@ -1,8 +1,8 @@
 ---
 slug: bpc-loas-quem-tem-direito
-titulo: BPC/LOAS: quem tem direito, renda e como pedir | Êxito Advogados
+titulo: BPC/LOAS: quem tem direito, renda e como pedir
 h1: BPC/LOAS: quem tem direito ao benefício de um salário mínimo
-descricao: Requisitos do BPC para idosos a partir de 65 anos e pessoas com deficiência, o limite de renda por pessoa da família, o CadÚnico, a avaliação médica e social e o que fazer quando o INSS nega.
+descricao: Requisitos do BPC para idosos a partir de 65 anos e pessoas com deficiência, o limite de renda por pessoa da família, o CadÚnico.
 resumo: O BPC paga um salário mínimo por mês a quem nunca contribuiu — e é um dos benefícios mais negados do INSS, quase sempre por causa do cálculo da renda familiar, que tem exceções pouco conhecidas.
 eyebrow: Previdência
 area: previdencia

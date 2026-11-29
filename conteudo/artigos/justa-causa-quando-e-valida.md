@@ -1,8 +1,8 @@
 ---
 slug: justa-causa-quando-e-valida
-titulo: Justa causa: quando é válida e quando pode ser revertida | Êxito Advogados
+titulo: Justa causa: quando é válida e quando pode ser revertida
 h1: Justa causa: quando ela é válida e quando a Justiça derruba
-descricao: As hipóteses do art. 482 da CLT, os três requisitos que a empresa precisa cumprir — imediatidade, proporcionalidade e proibição de dupla punição —, o que você perde e o que recupera se a justa causa for revertida.
+descricao: As hipóteses do art. 482 da CLT, os três requisitos que a empresa precisa cumprir — imediatidade, proporcionalidade e proibição de dupla punição.
 resumo: A justa causa é a punição mais grave do contrato de trabalho, e por isso a lei exige da empresa muito mais do que uma acusação. Quem precisa provar é ela — e é aí que a maioria das justas causas cai.
 eyebrow: Direitos do Trabalhador
 area: trabalho

@@ -1,8 +1,8 @@
 ---
 slug: justica-gratuita-quem-tem-direito
-titulo: Justiça gratuita: quem tem direito e como pedir | Êxito Advogados
+titulo: Justiça gratuita: quem tem direito e como pedir
 h1: Justiça gratuita: quem tem direito, o que ela cobre e como pedir
-descricao: Quem pode pedir a gratuidade de justiça, o que ela isenta — custas, perícia, honorários de sucumbência —, como se comprova a insuficiência de recursos e o que fazer se o pedido for negado.
+descricao: Quem pode pedir a gratuidade de justiça, o que ela isenta — custas, perícia, honorários de sucumbência.
 resumo: A gratuidade não é só para quem não tem nada: ela alcança quem não consegue arcar com as custas sem prejudicar o próprio sustento. E cobre a perícia, que costuma ser o maior custo do processo.
 eyebrow: Orientação
 area: consumidor

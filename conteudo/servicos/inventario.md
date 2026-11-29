@@ -1,9 +1,9 @@
 ---
 slug: inventario
 area: familia
-titulo: Advogado de Inventário em BH: em cartório ou judicial, prazos e ITCMD | Êxito Advogados
+titulo: Advogado de Inventário em BH: cartório, prazos e ITCMD
 h1: Inventário
-descricao: Inventário em cartório ou judicial, prazo para abrir, multa do ITCMD, partilha entre herdeiros, dívidas do falecido e imóveis sem escritura. Como destravar a herança com o menor custo e conflito possível.
+descricao: Inventário em cartório ou judicial, prazo para abrir, multa do ITCMD, partilha entre herdeiros, dívidas do falecido e imóveis sem escritura.
 resumo_card: Em cartório ou na Justiça, com partilha e ITCMD calculados.
 intro: Enquanto o inventário não é feito, os bens do falecido ficam travados: não podem ser vendidos, a conta não é liberada e o imposto acumula multa. Com acordo entre os herdeiros, dá para resolver em cartório em poucos meses.
 foto: reuniao-interna

@@ -1,8 +1,8 @@
 ---
 slug: quanto-tempo-demora-um-processo
-titulo: Quanto tempo demora um processo na Justiça? | Êxito Advogados
+titulo: Quanto tempo demora um processo na Justiça?
 h1: Quanto tempo demora um processo na Justiça?
-descricao: Prazos médios por tipo de ação — trabalhista, INSS, consumidor, família e indenização —, o que mais atrasa, quando cabe decisão liminar em dias e por que o acordo encurta tanto o caminho.
+descricao: Prazos médios por tipo de ação — trabalhista, INSS, consumidor, família e indenização —, o que mais atrasa.
 resumo: A resposta honesta varia de dias, quando há liminar, a anos, quando há perícia e recurso. Este texto mostra o que realmente determina o prazo — e o que dá para fazer para encurtá-lo.
 eyebrow: Orientação
 area: consumidor

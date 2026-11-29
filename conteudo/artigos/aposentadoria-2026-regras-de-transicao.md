@@ -1,8 +1,8 @@
 ---
 slug: aposentadoria-2026-regras-de-transicao
-titulo: Aposentadoria 2026: as regras de transição do INSS | Êxito Advogados
+titulo: Aposentadoria 2026: as regras de transição do INSS
 h1: Aposentadoria em 2026: todas as regras, ponto a ponto
-descricao: Pontos, idade progressiva, pedágio de 50% e pedágio de 100%: os requisitos de cada regra de transição do INSS em 2026, a regra permanente por idade e como descobrir qual delas paga mais no seu caso.
+descricao: Pontos, idade progressiva, pedágio de 50% e pedágio de 100%: os requisitos de cada regra de transição do INSS em 2026.
 resumo: Cada ano que passa, as regras de transição ficam mais duras — e quem pode se aposentar por mais de uma regra quase sempre descobre que elas pagam valores diferentes. Este é o mapa de 2026.
 eyebrow: Previdência
 area: previdencia

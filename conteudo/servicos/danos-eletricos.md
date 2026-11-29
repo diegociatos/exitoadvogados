@@ -1,9 +1,9 @@
 ---
 slug: danos-eletricos
 area: indenizacoes
-titulo: Aparelho Queimado por Queda de Energia: ressarcimento da CEMIG | Êxito Advogados
+titulo: Aparelho queimado por queda de energia: ressarcimento
 h1: Danos Elétricos e Energia
-descricao: Geladeira, TV, computador ou equipamento queimado por oscilação, pico ou queda de energia. Como pedir o ressarcimento à distribuidora, o que fazer se ela negar e quando cabe indenização por interrupção prolongada.
+descricao: Geladeira, TV, computador ou equipamento queimado por oscilação, pico ou queda de energia.
 resumo_card: Aparelhos queimados, alimentos perdidos e interrupções longas.
 intro: Um pico de energia queimou a geladeira, a televisão ou o equipamento de trabalho. A distribuidora responde por isso sem precisar ter culpa — mas o pedido precisa ser feito do jeito certo, antes de consertar ou jogar fora o aparelho.
 foto: equipe-trabalhando

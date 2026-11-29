@@ -1,8 +1,8 @@
 ---
 slug: carro-zero-com-defeito
-titulo: Carro zero com defeito: quando exigir outro veículo | Êxito Advogados
+titulo: Carro zero com defeito: quando exigir outro veículo
 h1: Carro zero com defeito: quando dá para exigir outro veículo ou o dinheiro de volta
-descricao: O prazo de 30 dias para a concessionária reparar, as três opções do consumidor, o defeito recorrente, a responsabilidade solidária da montadora e o que cobrar pelos dias com o carro parado.
+descricao: O prazo de 30 dias para a concessionária reparar, as três opções do consumidor, o defeito recorrente.
 resumo: Carro novo que volta à oficina pelo mesmo problema é o caso clássico em que o consumidor pode exigir outro veículo — e quase ninguém exige, porque não sabe que a escolha é sua.
 eyebrow: Direito do Consumidor
 area: consumidor

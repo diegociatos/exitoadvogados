@@ -1,9 +1,9 @@
 ---
 slug: tarifas-bancarias
 area: financeiro
-titulo: Tarifas Bancárias Abusivas: cesta, seguro e título de capitalização | Êxito Advogados
+titulo: Tarifas bancárias abusivas: cesta, seguro e capitalização
 h1: Tarifas Bancárias Abusivas
-descricao: Cesta de serviços que você não pediu, seguro e título de capitalização embutidos, cobrança por serviços essenciais que deveriam ser gratuitos. Como identificar e pedir a devolução.
+descricao: Cesta de serviços que você não pediu, seguro e título de capitalização embutidos, cobrança por serviços essenciais que deveriam ser gratuitos.
 resumo_card: Cesta não contratada, seguro e capitalização embutidos na conta.
 intro: Toda conta corrente tem um pacote mínimo de serviços que o banco é obrigado a oferecer de graça. Se você paga uma cesta que nunca escolheu, pode estar pagando por algo que não precisava.
 foto: equipe-trabalhando

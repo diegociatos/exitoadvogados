@@ -1,9 +1,9 @@
 ---
 slug: pensao-alimenticia
 area: familia
-titulo: Advogado de Pensão Alimentícia em BH: pedir, revisar e cobrar | Êxito Advogados
+titulo: Pensão Alimentícia em BH: pedir, revisar e cobrar
 h1: Pensão Alimentícia
-descricao: Como pedir pensão alimentícia, quanto costuma ser fixado, o que fazer quando não pagam e como revisar o valor. Orientação para quem precisa garantir o sustento dos filhos.
+descricao: Como pedir pensão alimentícia, quanto costuma ser fixado, o que fazer quando não pagam e como revisar o valor.
 resumo_card: Pedido, revisão, cobrança de atrasados e prisão do devedor.
 intro: Pensão atrasada não é problema pequeno nem pode esperar. A lei dá ferramentas fortes para cobrar — inclusive a prisão do devedor —, mas elas têm prazo e forma certos.
 foto: atendimento-cliente

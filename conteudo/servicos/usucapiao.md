@@ -1,9 +1,9 @@
 ---
 slug: usucapiao
 area: patrimonio
-titulo: Advogado de Usucapião em BH: judicial e em cartório | Êxito Advogados
+titulo: Advogado de Usucapião em BH: judicial e em cartório
 h1: Usucapião
-descricao: Usucapião extraordinária, ordinária, especial urbana e rural, judicial ou em cartório. Prazos de cada modalidade, requisitos, documentos e quanto tempo leva para transformar posse em propriedade.
+descricao: Usucapião extraordinária, ordinária, especial urbana e rural, judicial ou em cartório. Prazos de cada modalidade, requisitos.
 resumo_card: Transformar anos de posse em propriedade registrada, em cartório ou na Justiça.
 intro: Quem mora há anos num imóvel sem escritura, pagando IPTU e cuidando dele como dono, pode ter o direito de registrá-lo em seu nome. O prazo exigido depende da modalidade — pode ser de cinco a quinze anos.
 foto: planejamento-cliente

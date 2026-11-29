@@ -1,9 +1,9 @@
 ---
 slug: golpe-pix-fraude-bancaria
 area: consumidor
-titulo: Golpe do Pix e Fraude Bancária: o banco tem que devolver? | Êxito Advogados
+titulo: Golpe do Pix e Fraude Bancária: o banco tem que devolver?
 h1: Golpe do Pix e Fraude Bancária
-descricao: Pix feito em golpe, conta invadida, empréstimo contratado por terceiro, cartão clonado. Entenda quando o banco é obrigado a devolver o dinheiro e o que fazer nas primeiras horas.
+descricao: Pix feito em golpe, conta invadida, empréstimo contratado por terceiro, cartão clonado. Entenda quando o banco é obrigado a devolver o dinheiro e o que fazer.
 resumo_card: Pix em golpe, conta invadida, empréstimo feito por terceiro.
 intro: O banco responde por fraudes que acontecem dentro do sistema dele, mesmo sem culpa. A pergunta que decide o caso é se a operação fugia do seu padrão — e se o banco deveria ter percebido.
 foto: atendimento-cliente

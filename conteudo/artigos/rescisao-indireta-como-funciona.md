@@ -1,8 +1,8 @@
 ---
 slug: rescisao-indireta-como-funciona
-titulo: Rescisão indireta: como funciona e quando dá para pedir | Êxito Advogados
+titulo: Rescisão indireta: como funciona e quando dá para pedir
 h1: Rescisão indireta: sair da empresa recebendo como se tivesse sido demitido
-descricao: Salário atrasado, FGTS não depositado, assédio ou desvio de função. Entenda quando a Justiça reconhece a rescisão indireta, se você pode parar de trabalhar, como reunir prova e qual é o risco de o pedido ser negado.
+descricao: Salário atrasado, FGTS não depositado, assédio ou desvio de função. Entenda quando a Justiça reconhece a rescisão indireta, se você pode parar de trabalhar.
 resumo: É a chamada justa causa do empregador. Dá direito a tudo o que uma demissão sem justa causa daria — mas a decisão de continuar ou parar de trabalhar durante o processo é o ponto que mais causa prejuízo quando é tomada sozinha.
 eyebrow: Direitos do Trabalhador
 area: trabalho

@@ -1,9 +1,9 @@
 ---
 slug: uniao-estavel
 area: familia
-titulo: Advogado de União Estável em BH: reconhecimento, dissolução e herança | Êxito Advogados
+titulo: União Estável em BH: reconhecimento, dissolução e herança
 h1: União Estável
-descricao: Reconhecimento e dissolução de união estável, partilha de bens e direito à herança do companheiro. O que caracteriza a união, como provar e o que muda sem casamento formal.
+descricao: Reconhecimento e dissolução de união estável, partilha de bens e direito à herança do companheiro.
 resumo_card: Reconhecimento, dissolução, partilha e herança do companheiro.
 intro: Morar junto, dividir as contas e ser visto como casal pode ter os mesmos efeitos de um casamento — inclusive na partilha e na herança. O problema é que, sem papel, é preciso provar.
 foto: equipe-trabalhando

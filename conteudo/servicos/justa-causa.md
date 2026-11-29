@@ -1,9 +1,9 @@
 ---
 slug: justa-causa
 area: trabalho
-titulo: Demissão por Justa Causa Injusta: como reverter | Êxito Advogados
+titulo: Demissão por Justa Causa Injusta: como reverter
 h1: Reversão de Justa Causa
-descricao: Fui demitido por justa causa e não concordo. Entenda quando a justa causa é inválida, quem precisa provar o motivo e o que você recebe se ela for revertida na Justiça do Trabalho.
+descricao: Fui demitido por justa causa e não concordo. Entenda quando a justa causa é inválida, quem precisa provar o motivo e o que você recebe se ela for revertida.
 resumo_card: Justa causa sem prova, desproporcional ou aplicada fora de hora.
 intro: Na justa causa, quem precisa provar é a empresa. Se ela não conseguir demonstrar a falta grave, a demissão vira dispensa sem justa causa — com todas as verbas que foram negadas.
 foto: reuniao-interna

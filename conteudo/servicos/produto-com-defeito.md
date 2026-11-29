@@ -1,9 +1,9 @@
 ---
 slug: produto-com-defeito
 area: consumidor
-titulo: Produto com Defeito: troca, devolução do dinheiro e prazos | Êxito Advogados
+titulo: Produto com Defeito: troca, devolução do dinheiro e prazos
 h1: Produto com Defeito
-descricao: Celular, carro, eletrodoméstico ou móvel com defeito. Entenda o prazo de 30 dias para conserto, quando você pode exigir troca ou dinheiro de volta e os prazos para reclamar.
+descricao: Celular, carro, eletrodoméstico ou móvel com defeito. Entenda o prazo de 30 dias para conserto.
 resumo_card: Troca, conserto em 30 dias, devolução do dinheiro e prazos.
 intro: A loja tem trinta dias para consertar. Se não resolver, a escolha passa a ser sua — produto novo, dinheiro de volta ou desconto. E quem responde não é só o fabricante.
 foto: equipe-trabalhando

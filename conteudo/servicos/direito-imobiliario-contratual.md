@@ -1,9 +1,9 @@
 ---
 slug: direito-imobiliario-contratual
 area: patrimonio
-titulo: Atraso na Entrega de Imóvel, Distrato e Vícios de Construção | Êxito Advogados
+titulo: Atraso na Entrega de Imóvel, Distrato e Vícios de Construção
 h1: Direito Imobiliário Contratual
-descricao: Atraso na entrega de imóvel na planta, distrato com a construtora, devolução de valores, vícios construtivos e problemas com aluguel. O que diz a Lei do Distrato e o que pode ser cobrado.
+descricao: Atraso na entrega de imóvel na planta, distrato com a construtora, devolução de valores, vícios construtivos e problemas com aluguel.
 resumo_card: Atraso de obra, distrato, vícios construtivos e locação.
 intro: A construtora tem 180 dias de tolerância para entregar o imóvel. Depois disso, o atraso gera indenização — e, se você quiser desistir, a devolução do que pagou tem limites fixados em lei.
 foto: reuniao-interna

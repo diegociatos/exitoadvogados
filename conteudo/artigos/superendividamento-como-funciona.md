@@ -1,8 +1,8 @@
 ---
 slug: superendividamento-como-funciona
-titulo: Superendividamento: como renegociar todas as dívidas de uma vez | Êxito Advogados
+titulo: Superendividamento: renegociar todas as dívidas de uma vez
 h1: Superendividamento: como reunir todos os credores e renegociar de uma vez
-descricao: Como funciona a ação de superendividamento da Lei 14.181/2021, quem se enquadra, o mínimo existencial, o plano de até cinco anos, quais dívidas entram e quais ficam de fora.
+descricao: Como funciona a ação de superendividamento da Lei 14.181/2021, quem se enquadra, o mínimo existencial, o plano de até cinco anos.
 resumo: Renegociar com um banco de cada vez quase sempre significa trocar uma dívida por outra. A lei criou um procedimento em que todos os credores sentam à mesma mesa — e quem não aparece perde prioridade.
 eyebrow: Financeiro
 area: financeiro

@@ -1,9 +1,9 @@
 ---
 slug: nome-negativado-indevidamente
 area: consumidor
-titulo: Nome Negativado Indevidamente no SPC ou Serasa: indenização | Êxito Advogados
+titulo: Nome Negativado Indevidamente no SPC ou Serasa: indenização
 h1: Nome Negativado Indevidamente
-descricao: Nome no SPC ou Serasa por dívida que não existe, que já foi paga ou que você não reconhece. Entenda quando cabe dano moral, o prazo para a empresa limpar seu nome e como agir.
+descricao: Nome no SPC ou Serasa por dívida que não existe, que já foi paga ou que você não reconhece.
 resumo_card: Dívida inexistente, já paga ou não reconhecida nos cadastros.
 intro: Negativação indevida gera dano moral presumido: você não precisa provar que sofreu. Mas existe uma exceção importante que derruba muitos pedidos — e é bom conhecê-la antes.
 foto: atendimento-cliente

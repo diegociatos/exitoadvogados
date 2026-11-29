@@ -1,8 +1,8 @@
 ---
 slug: frustracao-de-safra-prorrogacao-divida-rural
-titulo: Frustração de safra: como pedir a prorrogação da dívida rural | Êxito Advogados
+titulo: Frustração de safra: como prorrogar a dívida rural
 h1: A safra frustrou: como pedir a prorrogação da dívida rural
-descricao: O direito de prorrogar o crédito rural por frustração de safra ou dificuldade de comercialização, o laudo necessário, o prazo para pedir e o que fazer quando o banco nega ou executa a cédula.
+descricao: O direito de prorrogar o crédito rural por frustração de safra ou dificuldade de comercialização, o laudo necessário.
 resumo: No crédito rural, a prorrogação por frustração de safra não é cortesia do banco — a jurisprudência a trata como direito do produtor. Mas ela depende de pedido formal, no tempo certo, com laudo.
 eyebrow: Financeiro
 area: financeiro

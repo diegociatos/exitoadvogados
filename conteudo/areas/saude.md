@@ -1,8 +1,8 @@
 ---
 slug: saude
-titulo: Advogado de Saúde em BH: plano de saúde, SUS e erro médico | Êxito Advogados
+titulo: Advogado de Saúde em BH: plano de saúde, SUS e erro médico
 h1: Saúde & Direitos
-descricao: Negativa de plano de saúde, tratamento negado pelo SUS, erro médico e falha em procedimento. Orientação para quem precisa de tratamento agora ou sofreu dano em um atendimento.
+descricao: Negativa de plano de saúde, tratamento negado pelo SUS, erro médico e falha em procedimento.
 intro: Em saúde, a pergunta quase nunca é se você tem direito — é se ele chega a tempo. Por isso a primeira medida costuma ser uma liminar, decidida em dias, não em anos.
 foto: atendimento-cliente
 extras: judicializacao-saude=Judicialização da Saúde

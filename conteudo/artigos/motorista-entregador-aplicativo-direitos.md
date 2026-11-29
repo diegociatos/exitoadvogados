@@ -1,8 +1,8 @@
 ---
 slug: motorista-entregador-aplicativo-direitos
-titulo: Motorista e entregador de aplicativo: que direitos existem hoje | Êxito Advogados
+titulo: Motorista e entregador de app: que direitos existem hoje
 h1: Motorista e entregador de aplicativo: quais direitos existem hoje
-descricao: O que já está garantido a quem trabalha por aplicativo — INSS, acidente durante a corrida, conta bloqueada sem explicação, cobranças indevidas — e em que pé está a regulamentação em discussão no Congresso.
+descricao: O que já está garantido a quem trabalha por aplicativo — INSS, acidente durante a corrida, conta bloqueada sem explicação, cobranças indevidas.
 resumo: Enquanto o Congresso discute a regulamentação, quem roda todo dia convive com três problemas concretos: ficar sem cobertura do INSS, se acidentar sem saber a quem recorrer e ter a conta bloqueada de um dia para o outro.
 eyebrow: Direitos do Trabalhador
 area: trabalho

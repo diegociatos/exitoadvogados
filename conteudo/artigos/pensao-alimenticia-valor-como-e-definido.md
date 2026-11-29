@@ -1,8 +1,8 @@
 ---
 slug: pensao-alimenticia-valor-como-e-definido
-titulo: Quanto é a pensão alimentícia? Como o valor é definido | Êxito Advogados
+titulo: Quanto é a pensão alimentícia? Como o valor é definido
 h1: Quanto é a pensão alimentícia? Como o valor é realmente definido
-descricao: Não existe percentual fixo em lei. Entenda o binômio necessidade e possibilidade, o que entra na conta das despesas do filho, como fica quando o pai é autônomo ou informal, e quando dá para revisar o valor.
+descricao: Não existe percentual fixo em lei. Entenda o binômio necessidade e possibilidade, o que entra na conta das despesas do filho.
 resumo: A ideia de que a pensão é sempre 30% do salário é um mito que atrapalha os dois lados. O valor sai de uma conta entre o que a criança precisa e o que o outro genitor pode pagar — e é essa conta que precisa ser demonstrada.
 eyebrow: Família e Sucessões
 area: familia

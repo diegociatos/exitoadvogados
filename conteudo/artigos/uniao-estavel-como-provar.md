@@ -1,8 +1,8 @@
 ---
 slug: uniao-estavel-como-provar
-titulo: União estável: como provar e quais são os direitos | Êxito Advogados
+titulo: União estável: como provar e quais são os direitos
 h1: União estável: como se prova e o que ela garante
-descricao: O que caracteriza união estável, como provar depois da separação ou da morte do companheiro, o regime de bens aplicável, o direito à herança e a pensão por morte do INSS.
+descricao: O que caracteriza união estável, como provar depois da separação ou da morte do companheiro, o regime de bens aplicável.
 resumo: A união estável gera quase os mesmos efeitos do casamento — partilha, herança e pensão por morte. A diferença é que, sem documento, tudo isso precisa ser provado, muitas vezes contra quem tem interesse contrário.
 eyebrow: Família e Sucessões
 area: familia

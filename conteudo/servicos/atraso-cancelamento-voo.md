@@ -1,9 +1,9 @@
 ---
 slug: atraso-cancelamento-voo
 area: consumidor
-titulo: Voo Atrasado ou Cancelado: direitos e indenização | Êxito Advogados
+titulo: Voo Atrasado ou Cancelado: direitos e indenização
 h1: Voo Atrasado, Cancelado ou Bagagem Extraviada
-descricao: Atraso, cancelamento, overbooking e bagagem extraviada. Saiba o que a companhia aérea é obrigada a oferecer no aeroporto, quando cabe indenização e quais são os prazos em voos nacionais e internacionais.
+descricao: Atraso, cancelamento, overbooking e bagagem extraviada. Saiba o que a companhia aérea é obrigada a oferecer no aeroporto.
 resumo_card: Atraso, cancelamento, overbooking e bagagem extraviada.
 intro: A assistência no aeroporto é obrigatória e começa na primeira hora. Já a indenização por dano moral não é automática — depende do que você perdeu. Saber a diferença evita frustração.
 foto: planejamento-cliente

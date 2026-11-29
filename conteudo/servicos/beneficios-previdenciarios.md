@@ -1,9 +1,9 @@
 ---
 slug: beneficios-previdenciarios
 area: previdencia
-titulo: Advogado Previdenciário em BH: aposentadoria, auxílio, BPC e pensão por morte | Êxito Advogados
+titulo: Benefícios do INSS em BH: aposentadoria, auxílio e BPC
 h1: Benefícios do INSS
-descricao: Aposentadoria negada ou calculada a menor, auxílio por incapacidade cortado, BPC/LOAS indeferido e pensão por morte. Como reverter a decisão do INSS e recuperar os atrasados desde o pedido original.
+descricao: Aposentadoria negada ou calculada a menor, auxílio por incapacidade cortado, BPC/LOAS indeferido e pensão por morte.
 resumo_card: Aposentadoria, auxílio por incapacidade, BPC e pensão por morte.
 intro: O INSS nega, corta e calcula errado com frequência — e a decisão dele não é a última palavra. Na Justiça, a perícia é feita por médico independente e os atrasados são pagos desde o primeiro pedido.
 foto: reuniao-interna

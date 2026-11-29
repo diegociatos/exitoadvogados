@@ -1,8 +1,8 @@
 ---
 slug: divorcio-em-cartorio-passo-a-passo
-titulo: Divórcio em cartório: passo a passo, documentos e custos | Êxito Advogados
+titulo: Divórcio em cartório: passo a passo, documentos e custos
 h1: Divórcio em cartório: quem pode fazer, quanto tempo leva e o que é preciso
-descricao: Como funciona o divórcio extrajudicial em cartório, quem pode usar, os documentos exigidos, o que acontece com os bens e os filhos, os custos e o passo a passo do pedido até a averbação.
+descricao: Como funciona o divórcio extrajudicial em cartório, quem pode usar, os documentos exigidos, o que acontece com os bens e os filhos.
 resumo: Quando há acordo, o divórcio pode sair em cartório em poucas semanas, sem juiz e sem audiência — inclusive por videoconferência. Mas a escritura precisa ser bem feita, porque desfazê-la depois é difícil.
 eyebrow: Família e Sucessões
 area: familia

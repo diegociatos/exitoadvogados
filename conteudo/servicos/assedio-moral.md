@@ -1,9 +1,9 @@
 ---
 slug: assedio-moral
 area: trabalho
-titulo: Assédio Moral no Trabalho: como provar e pedir indenização | Êxito Advogados
+titulo: Assédio Moral no Trabalho: como provar e pedir indenização
 h1: Assédio Moral no Trabalho
-descricao: Humilhação, isolamento, cobrança abusiva e perseguição no trabalho. Entenda o que caracteriza assédio moral, como reunir prova e o que pode ser pedido contra o empregador.
+descricao: Humilhação, isolamento, cobrança abusiva e perseguição no trabalho. Entenda o que caracteriza assédio moral.
 resumo_card: Humilhação, perseguição, metas abusivas e isolamento no trabalho.
 intro: Assédio moral não é um episódio isolado de grosseria. É um padrão repetido que desgasta, isola e adoece — e a empresa responde por ele, mesmo quando quem pratica é um gerente.
 foto: atendimento-cliente

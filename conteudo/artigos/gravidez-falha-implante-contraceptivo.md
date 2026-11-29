@@ -1,8 +1,8 @@
 ---
 slug: gravidez-falha-implante-contraceptivo
-titulo: Engravidei usando implante contraceptivo: quando cabe indenização | Êxito Advogados
+titulo: Engravidei com implante contraceptivo: cabe indenização?
 h1: Engravidei mesmo usando implante contraceptivo. Cabe indenização?
-descricao: Quando a gravidez com implante contraceptivo gera dever de indenizar, o que separa falha do método de erro do profissional, quais provas sustentam o caso e o que dá para pedir na Justiça.
+descricao: Quando a gravidez com implante contraceptivo gera dever de indenizar, o que separa falha do método de erro do profissional.
 resumo: Nem toda gravidez com implante é erro médico — mas quando o dispositivo não foi inserido, a paciente não foi orientada ou o sangramento foi ignorado, a responsabilidade existe. Este guia mostra como a diferença é provada.
 eyebrow: Erro médico e responsabilidade civil
 area: saude

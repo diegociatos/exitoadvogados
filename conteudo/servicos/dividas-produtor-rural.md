@@ -1,9 +1,9 @@
 ---
 slug: dividas-produtor-rural
 area: financeiro
-titulo: Dívidas de Produtor Rural: prorrogação, alongamento e defesa em execução | Êxito Advogados
+titulo: Dívidas de produtor rural: prorrogação e defesa
 h1: Dívidas de Produtor Rural
-descricao: Prorrogação de crédito rural por frustração de safra ou queda de preço, alongamento de dívidas, defesa em execução de cédula rural e proteção da pequena propriedade. Orientação para o produtor pessoa física.
+descricao: Prorrogação de crédito rural por frustração de safra ou queda de preço, alongamento de dívidas.
 resumo_card: Prorrogação por frustração de safra, alongamento e execução de cédula rural.
 intro: O crédito rural tem regras próprias, mais protetivas que as do crédito comum. Quando a safra frustra ou o preço despenca, a prorrogação da dívida não é favor do banco — em muitos casos, é direito do produtor.
 foto: planejamento-cliente

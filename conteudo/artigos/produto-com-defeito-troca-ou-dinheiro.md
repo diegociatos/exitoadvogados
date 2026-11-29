@@ -1,8 +1,8 @@
 ---
 slug: produto-com-defeito-troca-ou-dinheiro
-titulo: Produto com defeito: troca, conserto ou dinheiro de volta? | Êxito Advogados
+titulo: Produto com defeito: troca, conserto ou dinheiro de volta?
 h1: Produto com defeito: você escolhe troca, conserto ou dinheiro de volta?
-descricao: O prazo de 30 dias para o fornecedor consertar, as três opções que passam a ser do consumidor, os prazos de 30 e 90 dias para reclamar, o vício oculto e o que fazer quando a loja alega mau uso.
+descricao: O prazo de 30 dias para o fornecedor consertar, as três opções que passam a ser do consumidor, os prazos de 30 e 90 dias para reclamar.
 resumo: A regra que quase ninguém usa: passados 30 dias sem solução, a escolha entre produto novo, dinheiro de volta e desconto é do consumidor — não da loja.
 eyebrow: Direito do Consumidor
 area: consumidor

@@ -1,9 +1,9 @@
 ---
 slug: dividas-bancarias
 area: financeiro
-titulo: Advogado para Dívidas Bancárias em BH: execução, bloqueio e busca e apreensão | Êxito Advogados
+titulo: Dívidas bancárias em BH: execução, bloqueio e apreensão
 h1: Dívidas Bancárias
-descricao: Execução bancária, bloqueio de conta, busca e apreensão de veículo e cobrança judicial. Entenda o prazo de defesa, o que o banco pode e não pode penhorar e como negociar em posição melhor.
+descricao: Execução bancária, bloqueio de conta, busca e apreensão de veículo e cobrança judicial. Entenda o prazo de defesa.
 resumo_card: Execução, bloqueio de salário e busca e apreensão de veículo.
 intro: Quando o banco entra na Justiça, os prazos de defesa são curtos — quinze dias em muitos casos. O que se faz nesse intervalo define se a negociação vai acontecer nos termos do banco ou nos seus.
 foto: planejamento-cliente

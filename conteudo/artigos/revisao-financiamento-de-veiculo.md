@@ -1,8 +1,8 @@
 ---
 slug: revisao-financiamento-de-veiculo
-titulo: Revisão de financiamento de veículo: quando vale a pena | Êxito Advogados
+titulo: Revisão de financiamento de veículo: quando vale a pena
 h1: Revisão de financiamento de veículo: o que dá para discutir e o que não dá
-descricao: Juros acima da média do Banco Central, seguro prestamista embutido, tarifas de cadastro e de serviços de terceiros. O que a jurisprudência aceita rever no financiamento de carro ou moto, o que já rejeitou e como evitar a busca e apreensão.
+descricao: Juros acima da média do Banco Central, seguro prestamista embutido, tarifas de cadastro e de serviços de terceiros.
 resumo: Metade do que se promete em anúncio de "revisional" já foi rejeitado pelos tribunais. A outra metade — seguro embutido, tarifas e taxa acima da média — continua rendendo devolução. Saber separar evita processo inútil.
 eyebrow: Financeiro
 area: financeiro

@@ -1,8 +1,8 @@
 ---
 slug: prazos-para-entrar-na-justica
-titulo: Ainda dá tempo de entrar na Justiça? Os prazos por tipo de direito | Êxito Advogados
+titulo: Ainda dá tempo de entrar na Justiça? Prazos por direito
 h1: Perdi o prazo? Quanto tempo você tem para cobrar cada direito
-descricao: Tabela de prazos por tipo de direito — trabalhista, consumidor, INSS, indenização, dívidas, imóveis e família —, quando o prazo começa a contar e em que situações ele não corre.
+descricao: Tabela de prazos por tipo de direito — trabalhista, consumidor, INSS, indenização, dívidas, imóveis e família.
 resumo: Quase todo direito tem data de validade, e ela varia muito: dois anos aqui, cinco ali, dez em alguns casos. Antes de concluir que perdeu, vale conferir — o prazo nem sempre começa quando se imagina.
 eyebrow: Orientação
 area: consumidor

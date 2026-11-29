@@ -1,8 +1,8 @@
 ---
 slug: guarda-compartilhada-como-funciona
-titulo: Guarda compartilhada: como funciona na prática | Êxito Advogados
+titulo: Guarda compartilhada: como funciona na prática
 h1: Guarda compartilhada: o que é, o que não é e como funciona na prática
-descricao: Guarda compartilhada não é dividir a criança meio a meio. Entenda a diferença entre guarda e residência, como se monta o plano de convivência, quando a guarda unilateral é cabível e o que fazer quando o acordo não é cumprido.
+descricao: Guarda compartilhada não é dividir a criança meio a meio. Entenda a diferença entre guarda e residência, como se monta o plano de convivência.
 resumo: A confusão mais comum do direito de família é achar que guarda compartilhada significa a criança morando uma semana em cada casa. Entender a diferença entre guarda e residência resolve metade dos conflitos.
 eyebrow: Família e Sucessões
 area: familia

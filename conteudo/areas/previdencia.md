@@ -1,8 +1,8 @@
 ---
 slug: previdencia
-titulo: Advogado Previdenciário em BH: INSS, aposentadoria, auxílio e BPC | Êxito Advogados
+titulo: Advogado Previdenciário em BH: INSS, aposentadoria e BPC
 h1: INSS e Previdência
-descricao: Aposentadoria negada, auxílio por incapacidade cortado, BPC/LOAS indeferido e limbo previdenciário. Orientação para reverter decisões do INSS e recuperar os valores atrasados.
+descricao: Aposentadoria negada, auxílio por incapacidade cortado, BPC/LOAS indeferido e limbo previdenciário.
 intro: Uma negativa do INSS não é a palavra final. A perícia judicial é feita por um médico independente, e os atrasados são pagos desde a data do pedido original.
 foto: reuniao-interna
 extras: beneficios-previdenciarios=Benefícios do INSS, limbo-previdenciario=Limbo Previdenciário

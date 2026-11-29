@@ -1,8 +1,8 @@
 ---
 slug: revisao-da-vida-toda-encerrada
-titulo: Revisão da vida toda acabou: o que ainda dá para revisar no INSS | Êxito Advogados
+titulo: Revisão da vida toda acabou: o que ainda dá para revisar
 h1: A revisão da vida toda acabou. O que ainda dá para revisar no seu benefício?
-descricao: O STF encerrou definitivamente a revisão da vida toda. Entenda o que isso significa para quem já recebeu, para quem tinha ação em andamento, e quais revisões de benefício do INSS continuam valendo.
+descricao: O STF encerrou definitivamente a revisão da vida toda. Entenda o que isso significa para quem já recebeu, para quem tinha ação em andamento.
 resumo: A tese mais famosa do direito previdenciário chegou ao fim. Mas ela nunca foi a única: há outras revisões, menos conhecidas, que continuam sendo aceitas — e que costumam valer mais do que ela valeria.
 eyebrow: Previdência
 area: previdencia

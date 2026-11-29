@@ -1,9 +1,9 @@
 ---
 slug: regularizacao-imoveis
 area: patrimonio
-titulo: Regularização de Imóvel sem Escritura: adjudicação, retificação e Reurb | Êxito Advogados
+titulo: Regularização de imóvel sem escritura: como resolver
 h1: Regularização de Imóveis
-descricao: Imóvel sem escritura, com metragem errada na matrícula, construção não averbada ou cadeia de proprietários quebrada. Os caminhos para regularizar — muitos deles em cartório — e o que cada um exige.
+descricao: Imóvel sem escritura, com metragem errada na matrícula, construção não averbada ou cadeia de proprietários quebrada.
 resumo_card: Escritura, matrícula, averbação de construção e cadeia dominial.
 intro: Um imóvel com documentação irregular não pode ser vendido com segurança, nem financiado, nem herdado sem dor de cabeça. Na maior parte dos casos, dá para resolver em cartório — o que falta é saber qual procedimento usar.
 foto: equipe-trabalhando

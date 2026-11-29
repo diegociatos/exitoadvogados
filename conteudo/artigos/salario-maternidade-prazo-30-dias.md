@@ -1,8 +1,8 @@
 ---
 slug: salario-maternidade-prazo-30-dias
-titulo: Salário-maternidade: o INSS tem 30 dias para conceder | Êxito Advogados
+titulo: Salário-maternidade: o INSS tem 30 dias para conceder
 h1: Salário-maternidade: o INSS agora tem 30 dias para conceder
-descricao: A Lei 15.415/2026 fixou prazo de 30 dias para a concessão do salário-maternidade pago diretamente pelo INSS, com concessão provisória se o prazo for descumprido. Veja quem tem direito, a carência e o que fazer na demora.
+descricao: A Lei 15.415/2026 fixou prazo de 30 dias para a concessão do salário-maternidade pago diretamente pelo INSS.
 resumo: Uma lei de 2026 criou prazo e consequência para a demora do INSS no salário-maternidade. É uma mudança importante para quem é autônoma, MEI, desempregada ou segurada especial — exatamente quem mais espera.
 eyebrow: Previdência
 area: previdencia

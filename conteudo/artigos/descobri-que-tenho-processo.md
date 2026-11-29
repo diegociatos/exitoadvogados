@@ -1,8 +1,8 @@
 ---
 slug: descobri-que-tenho-processo
-titulo: Descobri que tenho um processo contra mim. O que fazer? | Êxito Advogados
+titulo: Descobri que tenho um processo contra mim. O que fazer?
 h1: Tem um processo contra você? Como descobrir e o que fazer primeiro
-descricao: Como consultar processos em seu nome pelo CPF, o que significa ser citado, os prazos de defesa de 15 e 5 dias, o que é revelia e o que fazer quando a conta é bloqueada sem aviso.
+descricao: Como consultar processos em seu nome pelo CPF, o que significa ser citado, os prazos de defesa de 15 e 5 dias.
 resumo: Muita gente só descobre que está sendo processada quando a conta é bloqueada. Dá para saber antes — e, depois da citação, o relógio da defesa começa a correr imediatamente.
 eyebrow: Orientação
 area: consumidor

@@ -1,8 +1,8 @@
 ---
 slug: acidente-de-trabalho-o-que-fazer
-titulo: Acidente de trabalho: o que fazer e quais são seus direitos | Êxito Advogados
+titulo: Acidente de trabalho: o que fazer e quais são seus direitos
 h1: Sofri um acidente de trabalho. O que fazer, na ordem certa?
-descricao: A emissão da CAT, a diferença entre benefício acidentário e comum, a estabilidade de 12 meses, o FGTS durante o afastamento e quando cabe indenização do empregador além do que o INSS paga.
+descricao: A emissão da CAT, a diferença entre benefício acidentário e comum, a estabilidade de 12 meses.
 resumo: Um acidente de trabalho gera direitos em duas frentes ao mesmo tempo — perante o INSS e perante a empresa. A maioria das pessoas só aciona a primeira, e é a segunda que costuma valer mais.
 eyebrow: Direitos do Trabalhador
 area: trabalho

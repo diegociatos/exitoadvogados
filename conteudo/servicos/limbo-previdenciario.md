@@ -1,9 +1,9 @@
 ---
 slug: limbo-previdenciario
 area: previdencia
-titulo: Limbo Previdenciário: INSS deu alta e a empresa não aceita a volta | Êxito Advogados
+titulo: Limbo previdenciário: alta do INSS e empresa não aceita
 h1: Limbo Previdenciário
-descricao: Recebeu alta do INSS, mas o médico da empresa diz que você não pode trabalhar — e ninguém paga nada. Entenda quem é responsável pelos salários desse período e como sair do limbo.
+descricao: Recebeu alta do INSS, mas o médico da empresa diz que você não pode trabalhar — e ninguém paga nada.
 resumo_card: Alta do INSS, empresa recusa o retorno e ninguém paga.
 intro: O INSS diz que você pode trabalhar. A empresa diz que não pode. Enquanto isso, não entra salário nem benefício. Essa situação tem nome, tem saída e, na maior parte dos casos, tem um responsável.
 foto: atendimento-cliente

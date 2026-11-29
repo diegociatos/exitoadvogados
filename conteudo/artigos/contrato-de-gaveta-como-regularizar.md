@@ -1,8 +1,8 @@
 ---
 slug: contrato-de-gaveta-como-regularizar
-titulo: Contrato de gaveta: como colocar o imóvel no seu nome | Êxito Advogados
+titulo: Contrato de gaveta: como colocar o imóvel no seu nome
 h1: Comprei com contrato de gaveta. Como coloco o imóvel no meu nome?
-descricao: O que o contrato de gaveta garante e o que não garante, a adjudicação compulsória — agora possível em cartório —, o que fazer quando o vendedor morreu ou sumiu, e quando o caminho é a usucapião.
+descricao: O que o contrato de gaveta garante e o que não garante, a adjudicação compulsória — agora possível em cartório.
 resumo: O contrato de gaveta prova que você comprou, mas não transfere a propriedade. A boa notícia é que existe um caminho direto para forçar essa transferência, e desde 2022 ele pode ser feito sem processo.
 eyebrow: Patrimônio
 area: patrimonio

@@ -1,8 +1,8 @@
 ---
 slug: trabalho
-titulo: Advogado Trabalhista para o Empregado em BH: rescisão, justa causa e assédio | Êxito Advogados
+titulo: Advogado Trabalhista em BH: rescisão, justa causa e assédio
 h1: Direitos do Trabalhador
-descricao: Verbas rescisórias não pagas, justa causa injusta, assédio moral, acidente de trabalho e horas extras. Orientação jurídica do lado do empregado, com prazo contado desde o primeiro dia.
+descricao: Verbas rescisórias não pagas, justa causa injusta, assédio moral, acidente de trabalho e horas extras.
 intro: Na Justiça do Trabalho o relógio corre rápido: são dois anos a partir da saída para entrar com a ação, e só os últimos cinco anos podem ser cobrados. Quem espera perde direito todo mês.
 extras: rescisao-indireta=Rescisão Indireta
 foto: equipe-trabalhando

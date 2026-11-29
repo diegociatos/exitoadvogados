@@ -1,9 +1,9 @@
 ---
 slug: guarda-de-filhos
 area: familia
-titulo: Advogado de Guarda de Filhos em BH: compartilhada, unilateral e convivência | Êxito Advogados
+titulo: Guarda de Filhos em BH: compartilhada e convivência
 h1: Guarda de Filhos
-descricao: Guarda compartilhada, guarda unilateral, regulamentação de convivência e alienação parental. O que a lei prioriza, como o juiz decide e como proteger a relação com seu filho.
+descricao: Guarda compartilhada, guarda unilateral, regulamentação de convivência e alienação parental.
 resumo_card: Guarda compartilhada ou unilateral, convivência e alienação parental.
 intro: Guarda compartilhada não quer dizer que a criança mora uma semana com cada um. Entender essa diferença é o primeiro passo para chegar a um arranjo que funcione na prática.
 foto: planejamento-cliente

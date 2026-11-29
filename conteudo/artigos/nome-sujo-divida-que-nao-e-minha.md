@@ -1,8 +1,8 @@
 ---
 slug: nome-sujo-divida-que-nao-e-minha
-titulo: Nome sujo por dívida que não é minha: o que fazer | Êxito Advogados
+titulo: Nome sujo por dívida que não é minha: o que fazer
 h1: Meu nome está sujo por uma dívida que não é minha. O que fazer?
-descricao: Como descobrir de onde vem a negativação, contestar com o credor, pedir a retirada do nome do Serasa e do SPC e quando cabe indenização por dano moral — inclusive a exceção que derruba muitos pedidos.
+descricao: Como descobrir de onde vem a negativação, contestar com o credor, pedir a retirada do nome do Serasa e do SPC e quando cabe indenização por dano moral.
 resumo: Descobrir o nome negativado por uma dívida desconhecida costuma acontecer na pior hora — no crédito negado, no aluguel recusado. A saída tem uma ordem, e a indenização tem uma regra que pouca gente conhece.
 eyebrow: Direito do Consumidor
 area: consumidor

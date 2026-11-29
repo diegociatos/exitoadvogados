@@ -1,8 +1,8 @@
 ---
 slug: preciso-de-advogado-ou-posso-sozinho
-titulo: Preciso de advogado ou posso entrar sozinho na Justiça? | Êxito Advogados
+titulo: Preciso de advogado ou posso entrar sozinho na Justiça?
 h1: Preciso de advogado ou posso resolver sozinho?
-descricao: Em quais casos a lei permite entrar na Justiça sem advogado, o limite do Juizado Especial, o que muda no recurso, e em que situações agir sozinho costuma custar mais caro do que contratar.
+descricao: Em quais casos a lei permite entrar na Justiça sem advogado, o limite do Juizado Especial, o que muda no recurso.
 resumo: Em algumas situações a lei realmente permite ir sozinho — e, em outras, isso é um erro caro. Este texto separa uma coisa da outra, com honestidade sobre quando não vale a pena nos procurar.
 eyebrow: Orientação
 area: consumidor

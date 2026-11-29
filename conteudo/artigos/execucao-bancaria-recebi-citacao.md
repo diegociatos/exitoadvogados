@@ -1,8 +1,8 @@
 ---
 slug: execucao-bancaria-recebi-citacao
-titulo: Recebi citação do banco: o que fazer nos primeiros 15 dias | Êxito Advogados
+titulo: Recebi citação do banco: o que fazer nos primeiros 15 dias
 h1: Recebi uma citação do banco. O que fazer nos primeiros 15 dias
-descricao: O que é execução de título extrajudicial, o prazo de embargos, o direito de parcelar o débito com entrada de 30%, quais bens não podem ser penhorados e como reverter bloqueio em conta-salário.
+descricao: O que é execução de título extrajudicial, o prazo de embargos, o direito de parcelar o débito com entrada de 30%.
 resumo: Quando o banco executa, não precisa provar que você deve: parte direto para a penhora. Mas o prazo de defesa é curto, e existe um direito de parcelamento que pouca gente usa.
 eyebrow: Financeiro
 area: financeiro

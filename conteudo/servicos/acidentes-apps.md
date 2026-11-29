@@ -1,9 +1,9 @@
 ---
 slug: acidentes-apps
 area: indenizacoes
-titulo: Acidente em Uber, 99 ou Aplicativo de Transporte: indenização | Êxito Advogados
+titulo: Acidente em Uber, 99 e apps: indenização ao passageiro
 h1: Acidentes em Uber, 99 e Aplicativos
-descricao: Acidente como passageiro de Uber, 99 ou outro aplicativo, ou atingido por um veículo de aplicativo. Quem responde — motorista, proprietário, plataforma e seguradora —, o que pode ser indenizado e o que fazer logo depois.
+descricao: Acidente como passageiro de Uber, 99 ou outro aplicativo, ou atingido por um veículo de aplicativo.
 resumo_card: Passageiro ou terceiro atingido: motorista, plataforma e seguro.
 intro: Quem se machuca numa corrida de aplicativo pode buscar reparação de mais de um responsável. A pergunta que decide o caso é quem responde por quê — e isso depende de você ser passageiro ou terceiro.
 foto: equipe-trabalhando

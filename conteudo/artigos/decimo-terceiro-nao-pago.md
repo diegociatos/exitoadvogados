@@ -2,7 +2,7 @@
 slug: decimo-terceiro-nao-pago
 titulo: 13º salário não pago: prazos e o que fazer | Êxito Advogados
 h1: 13º salário atrasado ou pago a menos: quais são os prazos e o que fazer
-descricao: Os prazos legais do 13º — primeira parcela até 30 de novembro e segunda até 20 de dezembro —, como conferir o cálculo, o que entra na base, e o que fazer quando a empresa atrasa, parcela errado ou não paga.
+descricao: Os prazos legais do 13º — primeira parcela até 30 de novembro e segunda até 20 de dezembro —, como conferir o cálculo, o que entra na base.
 resumo: A primeira parcela vence em 30 de novembro e a segunda em 20 de dezembro. Fora disso, a empresa está em atraso — e o cálculo quase sempre deixa de fora comissões e horas extras que deveriam entrar.
 eyebrow: Direitos do Trabalhador
 area: trabalho

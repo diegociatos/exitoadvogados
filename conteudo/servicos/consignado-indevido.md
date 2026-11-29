@@ -1,9 +1,9 @@
 ---
 slug: consignado-indevido
 area: financeiro
-titulo: Empréstimo Consignado Indevido no INSS: cancelar e pedir devolução | Êxito Advogados
+titulo: Consignado indevido no INSS: cancelar e pedir devolução
 h1: Empréstimo Consignado Indevido
-descricao: Descontos no benefício do INSS por empréstimo que você não fez, cartão de crédito consignado vendido como empréstimo, margem estourada e mensalidades de associações não autorizadas. Como cancelar e pedir devolução em dobro.
+descricao: Descontos no benefício do INSS por empréstimo que você não fez, cartão de crédito consignado vendido como empréstimo.
 resumo_card: Descontos no benefício que você não autorizou, com devolução em dobro.
 intro: Se aparece no seu extrato do INSS um desconto que você não reconhece, ele pode ser cancelado — e o que foi descontado, devolvido em dobro. O primeiro passo é descobrir de onde ele vem.
 foto: atendimento-cliente

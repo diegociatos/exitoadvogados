@@ -1,8 +1,8 @@
 ---
 slug: conta-de-luz-alta-cobranca-irregular
-titulo: Conta de luz alta e cobrança por irregularidade: como contestar | Êxito Advogados
+titulo: Conta de luz alta: como contestar a cobrança
 h1: Conta de luz muito alta ou cobrança por "irregularidade no medidor"
-descricao: Como contestar o TOI e a recuperação de consumo da CEMIG ou da COPASA, por que o corte por dívida antiga é proibido, o direito à perícia no medidor e o que fazer antes de assinar qualquer parcelamento.
+descricao: Como contestar o TOI e a recuperação de consumo da CEMIG ou da COPASA, por que o corte por dívida antiga é proibido.
 resumo: A concessionária encontra uma "irregularidade", calcula meses de consumo retroativo e ameaça cortar. Esse procedimento tem regras rígidas — e a mais importante delas limita o corte aos últimos 90 dias.
 eyebrow: Indenizações
 area: indenizacoes

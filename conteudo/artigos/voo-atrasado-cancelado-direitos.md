@@ -1,8 +1,8 @@
 ---
 slug: voo-atrasado-cancelado-direitos
-titulo: Voo atrasado ou cancelado: o que exigir no aeroporto | Êxito Advogados
+titulo: Voo atrasado ou cancelado: o que exigir no aeroporto
 h1: Voo atrasado ou cancelado: o que exigir ainda no aeroporto
-descricao: Os prazos de assistência material da ANAC — 1, 2 e 4 horas —, o direito de escolher entre reacomodação e reembolso, o que fazer com bagagem extraviada e quando o atraso gera indenização por dano moral.
+descricao: Os prazos de assistência material da ANAC — 1, 2 e 4 horas —, o direito de escolher entre reacomodação e reembolso.
 resumo: A assistência no aeroporto é obrigatória e começa na primeira hora, mesmo quando o atraso é por mau tempo. Já a indenização depende do que você perdeu — e isso se prova no momento, não depois.
 eyebrow: Direito do Consumidor
 area: consumidor

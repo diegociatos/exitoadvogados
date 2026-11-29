@@ -1,9 +1,9 @@
 ---
 slug: judicializacao-saude
 area: saude
-titulo: Plano de Saúde Negou Tratamento: liminar e cobertura | Êxito Advogados
+titulo: Plano de Saúde Negou Tratamento: liminar e cobertura
 h1: Plano de Saúde e SUS
-descricao: Cirurgia, medicamento, home care, terapia ou internação negados pelo plano de saúde ou pelo SUS. Como funciona a liminar, o que o plano é obrigado a cobrir mesmo fora do rol da ANS e o que o relatório médico precisa conter.
+descricao: Cirurgia, medicamento, home care, terapia ou internação negados pelo plano de saúde ou pelo SUS.
 resumo_card: Tratamento, cirurgia, remédio e home care negados — com liminar.
 intro: Quando o tratamento é urgente, a Justiça decide em dias — às vezes em horas. O que define a velocidade e a chance de sucesso é a qualidade do relatório médico que acompanha o pedido.
 foto: atendimento-cliente

@@ -1,9 +1,9 @@
 ---
 slug: erro-medico
 area: saude
-titulo: Advogado de Erro Médico em BH: indenização por falha em tratamento | Êxito Advogados
+titulo: Advogado de Erro Médico em BH: quando cabe indenização
 h1: Erro Médico
-descricao: Falha em cirurgia, diagnóstico errado, procedimento estético, parto ou implante. Entenda quando o erro médico gera indenização, quem responde — médico, hospital ou clínica — e como a prova é feita.
+descricao: Falha em cirurgia, diagnóstico errado, procedimento estético, parto ou implante. Entenda quando o erro médico gera indenização, quem responde.
 resumo_card: Cirurgia, diagnóstico, parto, estética e procedimentos que deram errado.
 intro: Nem todo resultado ruim é erro médico. O que a lei exige é técnica, cuidado e informação. Quando algum desses três falha e causa dano, a responsabilidade existe — e a perícia é quem decide.
 foto: atendimento-cliente

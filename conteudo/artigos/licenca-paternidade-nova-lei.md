@@ -1,8 +1,8 @@
 ---
 slug: licenca-paternidade-nova-lei
-titulo: Licença-paternidade: o que muda com a Lei 15.371/2026 | Êxito Advogados
+titulo: Licença-paternidade: o que muda com a Lei 15.371/2026
 h1: Licença-paternidade: o que muda com a nova lei, e a partir de quando
-descricao: A Lei 15.371/2026 amplia a licença-paternidade para 10, 15 e 20 dias de forma escalonada, cria o salário-paternidade no INSS e protege o pai contra demissão. Veja as datas, quem tem direito e o que fazer se a empresa negar.
+descricao: A Lei 15.371/2026 amplia a licença-paternidade para 10, 15 e 20 dias de forma escalonada, cria o salário-paternidade no INSS e protege o pai contra demissão.
 resumo: A licença de 5 dias vai acabar — mas não agora. A lei nova escalona o aumento entre 2027 e 2029, cria um benefício previdenciário próprio e protege o pai contra a demissão durante e logo após o afastamento.
 eyebrow: Direitos do Trabalhador
 area: trabalho

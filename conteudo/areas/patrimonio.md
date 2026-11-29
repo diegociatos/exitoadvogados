@@ -1,8 +1,8 @@
 ---
 slug: patrimonio
-titulo: Advogado Imobiliário em BH: usucapião, regularização e contratos | Êxito Advogados
+titulo: Advogado Imobiliário em BH: usucapião e regularização
 h1: Patrimônio e Imóveis
-descricao: Usucapião, regularização de imóvel sem escritura, inventário e problemas em contratos imobiliários — atraso de obra, distrato e vícios construtivos. Orientação para transformar posse em propriedade e proteger o que é seu.
+descricao: Usucapião, regularização de imóvel sem escritura, inventário e problemas em contratos imobiliários — atraso de obra, distrato e vícios construtivos.
 intro: Morar há anos num imóvel sem escritura, herdar um bem que ninguém consegue passar para o nome ou comprar na planta e não receber: o problema é jurídico, e ele tem solução.
 foto: planejamento-cliente
 extras: usucapiao=Usucapião, regularizacao-imoveis=Regularização de Imóveis, direito-imobiliario-contratual=Direito Imobiliário Contratual, inventario=Inventário

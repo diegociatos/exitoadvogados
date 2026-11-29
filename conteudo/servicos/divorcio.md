@@ -1,9 +1,9 @@
 ---
 slug: divorcio
 area: familia
-titulo: Advogado de Divórcio em BH: consensual, litigioso e em cartório | Êxito Advogados
+titulo: Advogado de Divórcio em BH: consensual e litigioso
 h1: Divórcio
-descricao: Divórcio consensual em cartório, divórcio litigioso e partilha de bens. Entenda qual caminho cabe no seu caso, quanto tempo leva e o que acontece com a casa, os filhos e as dívidas.
+descricao: Divórcio consensual em cartório, divórcio litigioso e partilha de bens. Entenda qual caminho cabe no seu caso, quanto tempo leva e o que acontece com a casa.
 resumo_card: Em cartório, por acordo judicial ou litigioso — com partilha de bens definida.
 intro: Não é preciso que o outro concorde para o divórcio acontecer. O que muda com o acordo é o caminho, o prazo e o custo — e isso é o que vamos definir na primeira conversa.
 foto: reuniao-interna

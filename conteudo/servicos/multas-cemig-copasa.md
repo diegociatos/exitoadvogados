@@ -1,9 +1,9 @@
 ---
 slug: multas-cemig-copasa
 area: indenizacoes
-titulo: Multa da CEMIG ou COPASA por Fraude no Medidor: como contestar | Êxito Advogados
+titulo: Multa da CEMIG ou COPASA no medidor: como contestar
 h1: Multas CEMIG e COPASA
-descricao: Cobrança de recuperação de consumo por suposta irregularidade no medidor, conta de luz ou água muito acima do normal, ameaça de corte. Como contestar o TOI, quando o corte é proibido e como pedir indenização.
+descricao: Cobrança de recuperação de consumo por suposta irregularidade no medidor, conta de luz ou água muito acima do normal, ameaça de corte.
 resumo_card: TOI, recuperação de consumo, conta alta e corte indevido.
 intro: A concessionária encontrou "irregularidade no medidor" e mandou uma cobrança de milhares de reais, com ameaça de corte. Essa cobrança tem regras rígidas — e muitas vezes elas não foram seguidas.
 foto: planejamento-cliente

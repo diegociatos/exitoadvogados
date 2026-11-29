@@ -1,8 +1,8 @@
 ---
 slug: inventario-quanto-custa-quanto-demora
-titulo: Inventário: quanto custa, quanto demora e como reduzir | Êxito Advogados
+titulo: Inventário: quanto custa, quanto demora e como reduzir
 h1: Inventário: quanto custa, quanto tempo demora e o que dá para economizar
-descricao: As três despesas do inventário — ITCMD, cartório ou custas e honorários —, o prazo de dois meses e a multa por atraso, a diferença de custo entre cartório e Justiça, e o que fazer quando não há dinheiro para pagar o imposto.
+descricao: As três despesas do inventário — ITCMD, cartório ou custas e honorários —, o prazo de dois meses e a multa por atraso.
 resumo: O imposto costuma ser a maior parte da conta, e o atraso o encarece. Entender a estrutura do custo antes de começar evita a situação mais comum: família com patrimônio parado e sem caixa para destravá-lo.
 eyebrow: Família e Sucessões
 area: familia

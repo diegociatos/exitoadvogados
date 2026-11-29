@@ -1,9 +1,9 @@
 ---
 slug: direito-consumidor-premium
 area: consumidor
-titulo: Compras e Serviços de Alto Valor: carro, viagem, móveis e eventos | Êxito Advogados
+titulo: Consumo de alto valor: carro, viagem, móveis e eventos
 h1: Consumo de Alto Valor
-descricao: Carro zero com defeito recorrente, pacote de viagem cancelado, móveis planejados atrasados, festa ou casamento com fornecedor que falhou. Como exigir o cumprimento, a devolução e a indenização em compras que pesam no orçamento.
+descricao: Carro zero com defeito recorrente, pacote de viagem cancelado, móveis planejados atrasados, festa ou casamento com fornecedor que falhou.
 resumo_card: Carro, viagem, móveis planejados e eventos que deram errado.
 intro: Quanto maior o valor da compra, maior o prejuízo quando o fornecedor falha — e maior a resistência dele em devolver. Nesses casos, a forma como a reclamação é feita desde o início muda o desfecho.
 foto: planejamento-cliente

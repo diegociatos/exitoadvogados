@@ -1,9 +1,9 @@
 ---
 slug: horas-extras
 area: trabalho
-titulo: Horas Extras Não Pagas: como calcular e cobrar | Êxito Advogados
+titulo: Horas Extras Não Pagas: como calcular e cobrar
 h1: Horas Extras
-descricao: Trabalhou além da jornada e não recebeu? Entenda o adicional mínimo de 50%, os reflexos em férias, 13º e FGTS, o banco de horas irregular e como provar a jornada real.
+descricao: Trabalhou além da jornada e não recebeu? Entenda o adicional mínimo de 50%, os reflexos em férias, 13º e FGTS.
 resumo_card: Jornada real além do ponto, banco de horas irregular e intervalos.
 intro: Hora extra não paga raramente é só a hora. Ela reflete em férias, 13º, FGTS e aviso prévio — e cinco anos de reflexos somam valores que surpreendem.
 foto: equipe-trabalhando

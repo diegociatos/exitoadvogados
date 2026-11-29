@@ -1,8 +1,8 @@
 ---
 slug: plano-de-saude-fora-do-rol-ans
-titulo: Plano negou tratamento fora do rol da ANS: o que mudou com o STF | Êxito Advogados
+titulo: Plano negou tratamento fora do rol: o que mudou com o STF
 h1: Tratamento fora do rol da ANS: o que mudou depois da decisão do STF
-descricao: O STF fixou cinco requisitos cumulativos para obrigar o plano de saúde a cobrir tratamento que não está no rol da ANS. Entenda cada um deles, o que o relatório médico precisa conter e quando a liminar ainda é possível.
+descricao: O STF fixou cinco requisitos cumulativos para obrigar o plano de saúde a cobrir tratamento que não está no rol da ANS.
 resumo: A regra mudou e ficou mais exigente: a cobertura fora do rol virou exceção, e só é obrigatória quando cinco condições estão presentes ao mesmo tempo. Saber quais são decide o pedido antes mesmo de ele ser feito.
 eyebrow: Saúde & Direitos
 area: saude

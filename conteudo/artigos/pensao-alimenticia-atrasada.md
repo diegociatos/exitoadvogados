@@ -1,8 +1,8 @@
 ---
 slug: pensao-alimenticia-atrasada
-titulo: Pensão alimentícia atrasada: o que fazer, passo a passo | Êxito Advogados
+titulo: Pensão alimentícia atrasada: o que fazer, passo a passo
 h1: Pensão alimentícia atrasada: o que fazer quando o pai ou a mãe para de pagar
-descricao: Pensão atrasada tem cobrança própria e rápida: prisão do devedor, desconto em folha, penhora, protesto e bloqueio de CNH. Veja qual medida usar em cada situação e o erro que faz a cobrança perder força.
+descricao: Pensão atrasada tem cobrança própria e rápida: prisão do devedor, desconto em folha, penhora, protesto e bloqueio de CNH.
 resumo: A lei trata dívida de pensão de forma diferente de qualquer outra dívida — inclusive com prisão. Mas a ferramenta mais forte só alcança os meses mais recentes, e esperar demais é o erro mais comum.
 eyebrow: Família e Sucessões
 area: familia

@@ -1,8 +1,8 @@
 ---
 slug: trabalho-sem-carteira-assinada
-titulo: Trabalhei sem carteira assinada: como provar o vínculo | Êxito Advogados
+titulo: Trabalhei sem carteira assinada: como provar o vínculo
 h1: Trabalhei sem carteira assinada. Como provo o vínculo e o que posso receber?
-descricao: Os quatro requisitos que caracterizam o vínculo de emprego, como provar o trabalho sem registro, o que pode ser cobrado com efeito retroativo — FGTS, férias, 13º e INSS — e os prazos para entrar com a ação.
+descricao: Os quatro requisitos que caracterizam o vínculo de emprego, como provar o trabalho sem registro, o que pode ser cobrado com efeito retroativo.
 resumo: Sem registro na carteira, o vínculo não deixa de existir: ele passa a depender de prova. E a prova de quem trabalhou sem registro costuma estar onde ninguém procura — no WhatsApp, no crachá e na memória dos colegas.
 eyebrow: Direitos do Trabalhador
 area: trabalho
