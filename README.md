@@ -105,6 +105,20 @@ Manager futuro pode lê-los. Eventos disparados:
 
 O arquivo respeita o sinal *Do Not Track* do navegador antes de carregar qualquer script externo.
 
+## Identificação da origem dos contatos
+
+O WhatsApp do escritório é compartilhado com outras marcas, então todo contato iniciado pelo site
+precisa chegar identificado. `js/origem.js`, carregado em todas as páginas, faz isso:
+
+- **WhatsApp:** reescreve todo link `wa.me` com a mensagem
+  *"Olá! Vim pelo site da Êxito Advogados (exitoadvogados.com.br). Página: [título da página]..."*.
+  Além de identificar a marca, mostra qual página gerou o contato.
+- **Formulários:** preenche `origem`, `pagina` e um `_subject` iniciado por `[Site Êxito Advogados]`.
+
+Sem JavaScript, os links continuam funcionando com a mensagem padrão, que também cita o site. A
+mensagem do WhatsApp é editável pelo visitante antes de enviar — o formulário é o único canal com
+identificação garantida.
+
 ## Formulários
 
 Os dois formulários (`index.html` e `diagnostico.html`) usam **FormSubmit**, que entrega o conteúdo

@@ -15,7 +15,7 @@ navegacao precisa ser atualizada primeiro)
 """
 import re, glob, html
 
-WHATS = ('https://wa.me/5531976993871?text=Ol%C3%A1%2C%20vim%20pelo%20site%20da%20'
+WHATS = ('https://wa.me/5531997129789?text=Ol%C3%A1%2C%20vim%20pelo%20site%20da%20'
          '%C3%8Axito%20Advogados%20e%20gostaria%20de%20um%20diagn%C3%B3stico.')
 
 # (rotulo, hub, [(slug, titulo)])  -- o rotulo tambem e a chave de icone do main.js

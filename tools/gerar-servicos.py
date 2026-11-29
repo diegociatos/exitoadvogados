@@ -72,7 +72,7 @@ def montar(meta, corpo, servicos):
         'name': 'Êxito Advogados — ' + meta['h1'],
         'description': meta['descricao'], 'url': url,
         'image': ROOT + '/images/og-exito-advogados.jpg',
-        'telephone': '+55 31 97699-3871',
+        'telephone': '+55 31 99712-9789',
         'address': {'@type': 'PostalAddress',
                     'streetAddress': 'Rua Guaicuí, 715, salas 203 a 207',
                     'addressLocality': 'Belo Horizonte', 'addressRegion': 'MG',

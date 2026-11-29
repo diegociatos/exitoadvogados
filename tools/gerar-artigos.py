@@ -17,7 +17,7 @@ Convencoes que valem regra:
 import re, os, glob, json, html
 
 ROOT = 'https://exitoadvogados.com.br'
-WHATS = ('https://wa.me/5531976993871?text=Ol%C3%A1%2C%20vim%20pelo%20site%20da%20'
+WHATS = ('https://wa.me/5531997129789?text=Ol%C3%A1%2C%20vim%20pelo%20site%20da%20'
          '%C3%8Axito%20Advogados%20e%20gostaria%20de%20um%20diagn%C3%B3stico.')
 
 AREAS = {
