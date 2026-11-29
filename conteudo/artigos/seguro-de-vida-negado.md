@@ -2,7 +2,7 @@
 slug: seguro-de-vida-negado
 titulo: Seguro de vida negado: quando a seguradora tem que pagar
 h1: Seguro de vida negado: quando a seguradora é obrigada a pagar
-descricao: As negativas mais comuns de seguro de vida — doença preexistente, suicídio, atraso no prêmio — e o que a Justiça diz sobre cada uma. Prazos curtos: vale agir logo.
+descricao: As negativas mais comuns de seguro de vida — doença preexistente, suicídio, atraso no prêmio — e o que a Justiça diz sobre cada uma.
 resumo: A doença preexistente é a desculpa mais usada para negar o seguro — e uma das mais derrubadas na Justiça. Se a seguradora não pediu exames na contratação, em regra não pode alegar depois.
 eyebrow: Direito do Consumidor
 area: consumidor

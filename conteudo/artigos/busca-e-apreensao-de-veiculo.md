@@ -2,7 +2,7 @@
 slug: busca-e-apreensao-de-veiculo
 titulo: Busca e apreensão de veículo: o que fazer e como reaver
 h1: Busca e apreensão de veículo: o que fazer antes e depois de levarem o carro
-descricao: Quando o banco pode pedir a busca e apreensão do carro financiado, o prazo de 5 dias para reaver, a defesa possível e o que acontece com a dívida depois do leilão.
+descricao: Quando o banco pode pedir a busca e apreensão do carro financiado, o prazo de 5 dias para reaver.
 resumo: Com duas ou três parcelas atrasadas, o banco já pode pedir o carro. Depois da apreensão há um prazo curto para reaver — e o leilão não encerra a dívida, como muita gente pensa.
 eyebrow: Financeiro
 area: financeiro

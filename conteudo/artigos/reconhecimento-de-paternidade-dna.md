@@ -2,7 +2,7 @@
 slug: reconhecimento-de-paternidade-dna
 titulo: Reconhecimento de paternidade e exame de DNA: como funciona
 h1: Reconhecimento de paternidade: como funciona, com e sem exame de DNA
-descricao: Como pedir o reconhecimento de paternidade, o que acontece se o suposto pai se recusar ao DNA, o reconhecimento direto em cartório e os efeitos sobre pensão e herança.
+descricao: Como pedir o reconhecimento de paternidade, o que acontece se o suposto pai se recusar ao DNA.
 resumo: O reconhecimento de paternidade pode ser feito em cartório, de forma voluntária, ou na Justiça. E quem se recusa ao exame de DNA não escapa: a recusa gera presunção de paternidade.
 eyebrow: Família e Sucessões
 area: familia

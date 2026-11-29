@@ -1,8 +1,8 @@
 ---
 slug: divida-de-condominio
-titulo: Dívida de condomínio: pode perder o imóvel? | Êxito Advogados
+titulo: Dívida de condomínio: pode perder o imóvel?
 h1: Dívida de condomínio: a cobrança, os limites e o risco sobre o imóvel
-descricao: Como funciona a cobrança de condomínio atrasado, multa e juros permitidos, por que a dívida pode levar o imóvel a leilão mesmo sendo bem de família e como negociar.
+descricao: Como funciona a cobrança de condomínio atrasado, multa e juros permitidos, por que a dívida pode levar o imóvel a leilão mesmo sendo bem de família e como.
 resumo: A dívida de condomínio tem uma característica que nenhuma outra tem: ela acompanha o imóvel e pode levá-lo a leilão — inclusive quando é a única moradia da família.
 eyebrow: Patrimônio
 area: patrimonio

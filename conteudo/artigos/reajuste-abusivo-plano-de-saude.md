@@ -2,7 +2,7 @@
 slug: reajuste-abusivo-plano-de-saude
 titulo: Reajuste abusivo de plano de saúde: como contestar
 h1: Reajuste do plano de saúde muito alto? Quando ele é abusivo e como contestar
-descricao: As três formas de reajuste do plano — anual, por faixa etária e de coletivo —, o que a ANS controla, quando o aumento é abusivo e como pedir a devolução do que foi pago a mais.
+descricao: As três formas de reajuste do plano — anual, por faixa etária e de coletivo —, o que a ANS controla.
 resumo: O plano individual tem teto da ANS. O coletivo não — e é nele que estão os reajustes mais pesados. Mas "livre negociação" não significa sem limite, e o excesso pode ser devolvido.
 eyebrow: Saúde & Direitos
 area: saude
