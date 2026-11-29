@@ -8,7 +8,7 @@ resumo_card: Tratamento, cirurgia, remédio e home care negados — com liminar.
 intro: Quando o tratamento é urgente, a Justiça decide em dias — às vezes em horas. O que define a velocidade e a chance de sucesso é a qualidade do relatório médico que acompanha o pedido.
 foto: atendimento-cliente
 relacionados: erro-medico
-artigos: plano-de-saude-fora-do-rol-ans
+artigos: plano-de-saude-fora-do-rol-ans, reajuste-abusivo-plano-de-saude
 cta_titulo: O plano de saúde ou o SUS negou um tratamento que você precisa agora?
 cta_texto: Envie o pedido médico, o relatório e a negativa por escrito — o plano é obrigado a fornecê-la. Casos urgentes são analisados no mesmo dia.
 ---
