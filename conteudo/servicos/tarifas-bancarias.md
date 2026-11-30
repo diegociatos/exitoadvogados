@@ -45,22 +45,6 @@ Contas usadas para receber benefício do INSS são alvo frequente de cobranças 
 - Tarifa cobrada mesmo sem usar os serviços
 - Gerente que condicionou crédito à compra de outro produto
 
-## O que está em jogo
-
-Tarifas de poucos reais por mês, somadas por anos e devolvidas em dobro, chegam a valores significativos.
-
-### A devolução
-
-Os valores pagos indevidamente, dentro do prazo legal, podem ser restituídos com correção.
-
-### A mudança para a conta essencial
-
-É possível exigir que a conta passe a ter apenas os serviços gratuitos, sem nenhum custo mensal.
-
-### O fim da venda casada
-
-Seguros e capitalizações impostos podem ser cancelados, com devolução do que foi pago.
-
 ## Documentos
 
 ### Extratos

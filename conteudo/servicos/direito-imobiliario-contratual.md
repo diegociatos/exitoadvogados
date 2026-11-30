@@ -47,21 +47,11 @@ Vícios que aparecem nos primeiros anos devem ser comunicados formalmente à con
 - Infiltrações e rachaduras no primeiro ano
 - Corretagem cobrada sem informação clara no contrato
 
-## O que está em jogo
+## Prazos
 
-Imóvel na planta costuma ser o maior investimento de uma família. Atrasos e distratos mal negociados geram perdas relevantes.
+### Garantia da obra
 
-### A indenização pelo atraso
-
-O percentual mensal sobre o valor pago, somado aos aluguéis pagos no período, pode representar valores altos.
-
-### O limite da retenção
-
-A lei fixa o máximo que a construtora pode reter. Tudo acima disso deve ser devolvido.
-
-### A garantia da obra
-
-Vícios que comprometem a solidez e a segurança do imóvel são de responsabilidade da construtora por cinco anos.
+A construtora responde por cinco anos pela solidez e segurança do imóvel (Código Civil, art. 618).
 
 ## Documentos
 

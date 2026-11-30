@@ -45,22 +45,6 @@ A ausência de notificação prévia, em algumas situações, gera direito ao ca
 - Dívida com mais de cinco anos ainda registrada
 - Cobrança insistente de valor que você já contestou
 
-## O que está em jogo
-
-O nome negativado bloqueia crédito, financiamento, aluguel e até oportunidades de emprego em algumas áreas.
-
-### A exclusão urgente
-
-É possível pedir, logo no início do processo, uma decisão liminar que determine a retirada do registro enquanto o caso é julgado.
-
-### A indenização
-
-Nos casos de negativação indevida sem outros registros legítimos, o dano moral é presumido. O valor varia conforme o tribunal e as circunstâncias.
-
-### A fraude com seus dados
-
-Se a negativação vem de contrato feito por terceiro, é sinal de que seus dados estão circulando. Boletim de ocorrência e contestação formal protegem contra novos registros.
-
 ## Documentos
 
 ### Extrato dos cadastros

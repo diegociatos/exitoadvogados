@@ -43,22 +43,6 @@ Pedir demissão no limbo significa abrir mão de verbas importantes. Há alterna
 - Orientação para pedir novo benefício sem que a empresa se responsabilize
 - Meses sem salário e sem benefício
 
-## O que está em jogo
-
-Cada mês no limbo é um mês sem renda. A demora em agir aumenta o prejuízo e complica a prova.
-
-### Os salários do período
-
-A empresa pode ser condenada a pagar todos os salários desde a alta do INSS até a solução, com reflexos.
-
-### O retorno ou a readaptação
-
-O objetivo é que o trabalhador volte a receber — seja trabalhando em função compatível, seja pelo restabelecimento do benefício.
-
-### A saída com direitos
-
-Se o vínculo ficou insustentável, a rescisão indireta permite encerrar o contrato recebendo como se tivesse sido dispensado sem justa causa.
-
 ## Documentos
 
 ### Comunicação de alta do INSS

@@ -45,22 +45,6 @@ A negativa administrativa não encerra a questão. A responsabilidade do banco p
 - Ligação de "central de segurança" pedindo dados ou transferência
 - Resposta padronizada do banco negando o ressarcimento
 
-## O que está em jogo
-
-Nas fraudes, o tempo é decisivo. Quanto antes o banco é acionado, maior a chance de bloquear o dinheiro antes que ele seja pulverizado.
-
-### O bloqueio dos valores
-
-O Mecanismo Especial de Devolução permite recuperar o dinheiro que ainda está na conta de destino. Horas fazem diferença.
-
-### A devolução pelo banco
-
-Mesmo que o dinheiro não seja localizado, o banco pode ser obrigado a ressarcir se houve falha de segurança.
-
-### O dano moral
-
-Fraudes que esvaziam a conta, geram dívida inexistente ou negativação costumam justificar indenização além do ressarcimento.
-
 ## Documentos
 
 ### Boletim de ocorrência

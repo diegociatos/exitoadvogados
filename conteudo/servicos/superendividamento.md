@@ -43,22 +43,6 @@ Descontos em folha que consomem boa parte da renda são um dos sinais mais comun
 - Acordos com um banco que atrasam as parcelas de outro
 - Ligações de cobrança de vários credores ao mesmo tempo
 
-## O que está em jogo
-
-O superendividamento não se resolve com força de vontade. Os juros compostos das linhas mais caras crescem mais rápido que qualquer esforço de pagamento.
-
-### O mínimo existencial
-
-A lei garante que o plano de pagamento preserve o necessário para a sobrevivência digna do consumidor e da família.
-
-### A reunião de credores
-
-Todos os credores negociam juntos, o que evita que o consumidor seja pressionado a priorizar o que liga com mais insistência.
-
-### A revisão dos contratos
-
-No processo, cláusulas e juros abusivos podem ser revisados, reduzindo o saldo que entra no plano.
-
 ## Documentos
 
 ### Lista de dívidas

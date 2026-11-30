@@ -45,21 +45,11 @@ Riscos que nunca foram mencionados, ausência de termo de consentimento ou mudan
 - Sintomas relatados e ignorados no atendimento
 - Resultado estético muito diferente do prometido
 
-## O que está em jogo
+## Prazos
 
-Casos de erro médico envolvem saúde, renda e, muitas vezes, sequelas permanentes. A reparação precisa considerar tudo isso.
+### Prazo para a ação
 
-### Os danos materiais
-
-Despesas com novos tratamentos, medicamentos, cirurgias corretivas e o que se deixou de ganhar durante a recuperação.
-
-### Os danos morais e estéticos
-
-Dor, sofrimento, cicatrizes e deformidades são indenizados de forma autônoma — o dano estético é somado ao moral.
-
-### A pensão
-
-Quando o erro reduz a capacidade de trabalho de forma permanente, cabe pensão proporcional à perda.
+Em regra, cinco anos, contados de quando o paciente conhece o dano e quem o causou (Código de Defesa do Consumidor, art. 27).
 
 ## Documentos
 

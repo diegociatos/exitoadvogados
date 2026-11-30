@@ -43,22 +43,6 @@ Para ser reconhecido como herdeiro e participar do inventário, quando a famíli
 - Negativa do INSS em conceder pensão por morte
 - Separação sem nenhum documento sobre a divisão dos bens
 
-## O que está em jogo
-
-Sem formalização, direitos que existem na lei dependem de prova — e a prova fica mais difícil com o tempo.
-
-### A partilha
-
-Imóveis, veículos e investimentos adquiridos durante a união são divididos, mesmo em nome de um só. Mas é preciso demonstrar quando a união começou.
-
-### A herança
-
-O companheiro tem os mesmos direitos sucessórios do cônjuge. Sem prova da união, fica de fora do inventário até obter o reconhecimento judicial.
-
-### A pensão por morte
-
-O INSS exige prova da união estável para conceder o benefício. Documentos reunidos em vida simplificam muito o pedido.
-
 ## Documentos
 
 ### Prova de residência comum

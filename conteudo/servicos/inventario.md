@@ -45,21 +45,11 @@ Inventários antigos, abandonados há anos, podem ser retomados. Imóveis que ai
 - Suspeita de filho fora do casamento ou de doações em vida
 - Imóveis em nome de pessoas que faleceram há décadas
 
-## O que está em jogo
+## Prazos
 
-O inventário mal conduzido gera multa, conflito familiar e bens que perdem valor por anos parados.
+### Abertura do inventário
 
-### O imposto
-
-O ITCMD tem alíquota, base de cálculo e multa por atraso definidas pelo estado. Um planejamento correto da partilha pode reduzir o custo.
-
-### O cônjuge e o companheiro
-
-Os direitos do cônjuge ou do companheiro sobrevivente dependem do regime de bens e podem incluir meação, herança e direito real de habitação sobre o imóvel da família.
-
-### Os bens irregulares
-
-Imóveis sem escritura ou com construção não averbada precisam ser tratados dentro do inventário ou regularizados antes.
+Dois meses, contados do falecimento (Código de Processo Civil, art. 611). O atraso pode gerar multa no ITCMD, conforme a lei do estado.
 
 ## Documentos
 

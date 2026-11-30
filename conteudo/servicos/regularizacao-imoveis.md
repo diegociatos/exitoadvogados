@@ -49,22 +49,6 @@ Contrato quitado e vendedor que não outorga a escritura: situação típica de 
 - Imóvel sem matrícula, só com transcrição antiga
 - Loteamento sem registro na prefeitura
 
-## O que está em jogo
-
-A irregularidade reduz o valor do imóvel, impede o crédito e transfere o problema para os herdeiros.
-
-### O valor de mercado
-
-Imóveis regulares valem significativamente mais e vendem mais rápido.
-
-### O crédito
-
-Sem matrícula regular, o imóvel não serve de garantia e não pode ser financiado pelo comprador.
-
-### A herança
-
-O que não for regularizado em vida precisa ser resolvido no inventário, com mais custo e mais tempo.
-
 ## Documentos
 
 ### Matrícula atualizada

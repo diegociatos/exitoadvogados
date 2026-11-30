@@ -45,21 +45,15 @@ Se o defeito provocou acidente, incêndio, lesão ou prejuízo a outros bens, a 
 - Veículo novo com falhas recorrentes nos primeiros meses
 - Recusa da garantia alegando "mau uso" sem laudo
 
-## O que está em jogo
+## Prazos
 
-Produtos de alto valor — carros, eletrônicos, móveis planejados — representam uma parcela grande do orçamento. Os prazos curtos exigem ação rápida.
+### Prazo para reclamar do defeito
 
-### A escolha é sua
+Trinta dias para produtos não duráveis e noventa dias para duráveis (Código de Defesa do Consumidor, art. 26). No defeito oculto, o prazo conta de quando ele aparece.
 
-Esgotados os trinta dias, é o consumidor quem decide entre troca, devolução ou abatimento. A loja não pode impor a alternativa.
+### Prazo do fornecedor
 
-### Os prazos de reclamação
-
-A reclamação formal ao fornecedor, comprovada, suspende o prazo decadencial até a resposta negativa. Guardar o protocolo é essencial.
-
-### A reparação dos danos
-
-Gastos com transporte enquanto o carro estava na oficina, produtos estragados na geladeira que parou, dias de trabalho perdidos: tudo pode ser cobrado.
+O fornecedor tem até trinta dias para sanar o vício (art. 18, § 1º).
 
 ## Documentos
 

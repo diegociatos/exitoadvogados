@@ -43,21 +43,15 @@ Em vez de pedir demissão e perder direitos, o assédio pode fundamentar a resci
 - Exposição de resultados individuais de forma humilhante
 - Crises de ansiedade ou insônia ligadas ao trabalho
 
-## O que está em jogo
+## Prazos
 
-Assédio moral é difícil de provar depois que o trabalhador saiu da empresa e perdeu acesso a colegas e mensagens. A prova se constrói durante.
+### Prazo para entrar com a ação
 
-### A prova
+Dois anos, contados do fim do contrato de trabalho (Constituição, art. 7º, XXIX).
 
-Mensagens, e-mails, áudios e testemunhas são a base. A gravação de conversa da qual o próprio trabalhador participa é aceita pelos tribunais como prova.
+### Período que pode ser cobrado
 
-### A saúde
-
-Relatórios médicos e psicológicos que relacionam o adoecimento ao trabalho ampliam o que pode ser pedido e podem gerar estabilidade.
-
-### A saída
-
-Pedir demissão por causa do assédio faz o trabalhador abrir mão de verbas importantes. A rescisão indireta preserva esses direitos.
+Os últimos cinco anos, contados da data em que a ação é proposta.
 
 ## Documentos
 

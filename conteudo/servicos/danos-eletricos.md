@@ -45,22 +45,6 @@ Interrupções longas geram compensação e, com prejuízos comprovados, indeniz
 - Perda de alimentos ou medicamentos por falta de energia
 - Vizinhos com o mesmo problema na mesma data
 
-## O que está em jogo
-
-Eletrodomésticos e equipamentos de trabalho têm alto custo de reposição, e a perda de um aparelho essencial afeta toda a rotina da casa.
-
-### O procedimento correto
-
-O pedido administrativo, com protocolo e sem descarte do aparelho, é o que sustenta o ressarcimento.
-
-### A prova técnica
-
-Um laudo de assistência técnica atestando dano por descarga ou oscilação elétrica fortalece o pedido.
-
-### Os prejuízos indiretos
-
-Alimentos, medicamentos, dias sem trabalhar e aluguel de equipamento substituto também podem ser cobrados.
-
 ## Documentos
 
 ### Protocolo do pedido

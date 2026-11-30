@@ -3,7 +3,7 @@ slug: financeiro
 titulo: Advogado Bancário em BH: dívidas e juros abusivos
 h1: Dívidas e Bancos
 descricao: Dívidas bancárias, revisão de juros abusivos, empréstimo consignado indevido, tarifas cobradas sem autorização e dívidas de produtor rural.
-intro: Dever ao banco não significa aceitar qualquer cobrança. Juros acima da média de mercado, descontos que você não autorizou e tarifas indevidas podem ser revistos — e muitas vezes devolvidos em dobro.
+intro: Dever ao banco não significa aceitar qualquer cobrança. Juros acima da média de mercado, descontos que você não autorizou e tarifas indevidas podem ser revistos.
 foto: planejamento-cliente
 extras: dividas-bancarias=Dívidas Bancárias, revisao-contratos-bancarios=Revisão de Contratos Bancários, consignado-indevido=Empréstimo Consignado Indevido, tarifas-bancarias=Tarifas Bancárias Abusivas, dividas-produtor-rural=Dívidas de Produtor Rural, superendividamento=Superendividamento
 titulo_grade: Qual é o problema com o banco?

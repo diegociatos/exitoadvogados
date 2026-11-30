@@ -43,21 +43,15 @@ Acusação de furto, fraude ou desonestidade que não se confirma gera, além da
 - Acusação de furto ou fraude sem boletim de ocorrência ou apuração
 - Demissão logo após afastamento, gravidez ou reclamação interna
 
-## O que está em jogo
+## Prazos
 
-A diferença entre uma demissão por justa causa e uma sem justa causa pode passar de vários salários — além do registro na vida profissional.
+### Prazo para entrar com a ação
 
-### As verbas negadas
+Dois anos, contados do fim do contrato de trabalho (Constituição, art. 7º, XXIX).
 
-Aviso prévio, multa de 40% do FGTS, férias e 13º proporcionais: tudo volta a ser devido com a reversão.
+### Período que pode ser cobrado
 
-### O seguro-desemprego
-
-Revertida a justa causa, o trabalhador pode ter direito às parcelas do seguro, conforme a data da decisão e as regras do benefício.
-
-### A reputação
-
-Uma acusação de desonestidade circula no mercado. A decisão judicial que a afasta é também uma forma de restabelecer o nome do trabalhador.
+Os últimos cinco anos, contados da data em que a ação é proposta.
 
 ## Documentos
 

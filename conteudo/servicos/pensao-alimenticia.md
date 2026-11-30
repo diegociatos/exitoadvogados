@@ -43,21 +43,11 @@ Quando a situação financeira de quem paga ou as necessidades de quem recebe mu
 - Pensão fixada há anos, sem reajuste desde então
 - Filho que completou 18 anos e o pagamento foi cortado sem decisão judicial
 
-## O que está em jogo
+## Prazos
 
-Pensão é sustento. Cada mês sem pagamento é um mês em que o custo da criança recai sobre um só genitor.
+### Prisão civil
 
-### O tempo corre contra a cobrança
-
-A prisão civil só alcança as três últimas parcelas. Deixar a dívida acumular por anos enfraquece a ferramenta mais eficaz de cobrança.
-
-### Acordo sem homologação não obriga
-
-Combinado verbal ou por mensagem não dá base para cobrança judicial. Sem título, é preciso primeiro fixar a pensão, e só depois cobrar.
-
-### A maioridade não encerra a pensão sozinha
-
-O pagamento não pode ser cortado automaticamente aos 18 anos. A exoneração depende de decisão judicial, e a pensão pode continuar se o filho estiver estudando.
+A cobrança com pedido de prisão alcança as três parcelas anteriores ao pedido e as que vencerem no processo (Código de Processo Civil, art. 528, § 7º).
 
 ## Documentos
 

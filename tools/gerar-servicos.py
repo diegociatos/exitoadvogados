@@ -13,7 +13,7 @@ texto; o esqueleto e os blocos sobre o escritorio sao os mesmos, de proposito.
     ## Resumo                 paragrafo de abertura do corpo
     ## Quando procurar        tres cartoes, um "### titulo" + paragrafo cada
     ## Sinais de atencao      lista simples, vira as pills
-    ## O que esta em jogo     paragrafo + tres "### titulo" + paragrafo
+    ## Prazos                 opcional; "### titulo" + paragrafo, so com prazo legal real
     ## Documentos             "### titulo" + paragrafo, quantos precisar
     ## Perguntas frequentes   "### pergunta" + resposta -> vira FAQPage
 """
@@ -61,8 +61,7 @@ def montar(meta, corpo, servicos):
 
     quando = cartoes(sec.get('Quando procurar', ''))
     sinais = re.findall(r'^[-*] (.+)$', sec.get('Sinais de atenção', ''), re.M)
-    jogo_intro = antes_dos_cartoes(sec.get('O que está em jogo', ''))
-    jogo = cartoes(sec.get('O que está em jogo', ''))
+    prazos = cartoes(sec.get('Prazos', ''))
     docs = cartoes(sec.get('Documentos', ''))
     faq = cartoes(sec.get('Perguntas frequentes', ''))
 
@@ -162,13 +161,15 @@ def montar(meta, corpo, servicos):
            WHATS))
 
     jogo_html = ''
-    if jogo:
+    if prazos:
         cards = ''.join('<div class="value-card"><b>%s</b><p>%s</p></div>' % (esc(t), inline(c))
-                        for t, c in jogo)
+                        for t, c in prazos)
         jogo_html = ('<section class="landing-section"><div class="landing-head">'
-                     '<span class="eyebrow">Por que agir agora</span>'
-                     '<h2>O que está em jogo</h2><p>%s</p></div>'
-                     '<div class="value-grid">%s</div></section>' % (inline(jogo_intro), cards))
+                     '<span class="eyebrow">Prazos legais</span>'
+                     '<h2>Prazos que a lei fixa</h2>'
+                     '<p>Informação geral. O prazo de cada caso depende dos fatos e deve ser '
+                     'conferido com um advogado.</p></div>'
+                     '<div class="value-grid">%s</div></section>' % cards)
 
     processo = (
         '<section class="landing-section landing-dark"><div class="landing-head">'
@@ -176,7 +177,7 @@ def montar(meta, corpo, servicos):
         '<h2>De dúvida a estratégia, em quatro etapas.</h2></div>'
         '<div class="process-grid">'
         '<div class="process-step"><span>1</span><b>Entendimento inicial</b>'
-        '<p>Você conta o que aconteceu, sem formalidade e sem compromisso.</p></div>'
+        '<p>Você conta o que aconteceu, em linguagem simples.</p></div>'
         '<div class="process-step"><span>2</span><b>Análise documental</b>'
         '<p>Conferimos provas, contratos, comunicações, prazos e fragilidades.</p></div>'
         '<div class="process-step"><span>3</span><b>Estratégia jurídica</b>'

@@ -49,21 +49,15 @@ Propostas de crédito para uso futuro ou de devolução parcelada podem ser pior
 - Contrato com multa que retém todo o valor pago
 - Fornecedor que só responde por telefone, nunca por escrito
 
-## O que está em jogo
+## Prazos
 
-Em compras de alto valor, a diferença entre um bom e um mau acordo é grande — e o fornecedor sabe disso.
+### Prazo para reclamar do defeito
 
-### A escolha do consumidor
+Trinta dias para produtos e serviços não duráveis e noventa dias para duráveis (Código de Defesa do Consumidor, art. 26).
 
-Esgotado o prazo legal para sanar o vício, é o consumidor quem escolhe entre troca, devolução ou abatimento.
+### Prazo do fornecedor
 
-### Os prejuízos colaterais
-
-Carro alugado enquanto o seu estava na oficina, diárias perdidas, novo fornecedor contratado às pressas: tudo pode ser cobrado.
-
-### A prova escrita
-
-Reclamações feitas por telefone raramente servem de prova. Formalizar por escrito desde o início protege o consumidor.
+O fornecedor tem até trinta dias para sanar o vício (art. 18, § 1º).
 
 ## Documentos
 

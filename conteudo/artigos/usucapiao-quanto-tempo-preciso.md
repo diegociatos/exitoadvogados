@@ -2,7 +2,7 @@
 slug: usucapiao-quanto-tempo-preciso
 titulo: Usucapião: quanto tempo de posse é preciso?
 h1: Usucapião: quanto tempo de posse eu preciso ter?
-descricao: Os prazos de cada modalidade de usucapião — 15, 10, 5 e 2 anos —, o que conta como posse, como provar os anos de ocupação e quando dá para fazer tudo em.
+descricao: Os prazos de cada modalidade de usucapião — 15, 10, 5 e 2 anos —, o que conta como posse, como provar a ocupação e quando dá para resolver em cartório.
 resumo: A resposta varia de 2 a 15 anos, conforme o tipo de imóvel, o uso que você faz dele e se existe algum documento de compra. Escolher a modalidade errada é a causa mais comum de ação perdida.
 eyebrow: Patrimônio
 area: patrimonio

@@ -53,22 +53,6 @@ Sem registro, o imóvel não pode ser vendido com segurança, financiado nem dad
 - Ocupação de terreno sem nenhum documento
 - Herdeiros que não sabem onde está a documentação do imóvel
 
-## O que está em jogo
-
-Um imóvel irregular vale bem menos do que um imóvel registrado, e a regularização costuma custar uma fração dessa diferença.
-
-### A modalidade certa
-
-Escolher a modalidade adequada define o prazo exigido e as provas necessárias. Um erro de enquadramento pode levar à improcedência.
-
-### A prova da posse
-
-Contas, IPTU, fotos antigas, testemunhas e declarações de vizinhos demonstram há quanto tempo a posse existe.
-
-### A via extrajudicial
-
-Quando cabível, o cartório resolve em prazo bem menor que o de uma ação judicial.
-
 ## Documentos
 
 ### Prova do início da posse

@@ -2,7 +2,7 @@
 slug: familia
 titulo: Advogado de Família em BH: divórcio, pensão e guarda
 h1: Família e Sucessões
-descricao: Divórcio, pensão alimentícia, guarda de filhos e união estável. Orientação jurídica para quem precisa reorganizar a vida familiar com segurança e sem.
+descricao: Divórcio, pensão alimentícia, guarda de filhos e união estável. Orientação jurídica para quem precisa reorganizar a vida familiar com segurança.
 intro: Divórcio, pensão, guarda e união estável mexem com dinheiro, com rotina e com filhos ao mesmo tempo. O papel do advogado é resolver o jurídico para que você possa cuidar do resto.
 extras: inventario=Inventário
 foto: reuniao-interna

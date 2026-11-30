@@ -43,22 +43,6 @@ Empresa, imóveis financiados, investimentos ou bens em nome de terceiros exigem
 - Empresa ou bens registrados em nome de parentes
 - Saída de casa sem nenhum documento sobre a guarda dos filhos
 
-## O que está em jogo
-
-O divórcio é o momento em que a vida financeira de duas pessoas é separada de forma definitiva. O que ficar mal resolvido agora vira dívida, disputa ou novo processo depois.
-
-### A partilha
-
-Um bem esquecido na partilha pode ser discutido depois em sobrepartilha, mas com custo e desgaste. O levantamento completo do patrimônio — inclusive dívidas — evita isso.
-
-### Os filhos
-
-Guarda, convivência e pensão precisam de decisão formal. Acordos apenas verbais não são exigíveis e deixam o filho sem proteção se a relação entre os pais piorar.
-
-### O nome e a documentação
-
-Retorno ao nome de solteiro, averbação na certidão de casamento e atualização de documentos fecham o processo. Sem a averbação, o divórcio não produz efeitos perante terceiros.
-
 ## Documentos
 
 ### Certidão de casamento

@@ -43,21 +43,15 @@ Bagagem extraviada, danificada ou violada gera direito a indenização material 
 - Bagagem que não chegou ao destino em sete dias em voo nacional
 - Reembolso prometido que não foi feito
 
-## O que está em jogo
+## Prazos
 
-Viagens atrasadas envolvem gastos e perdas que só podem ser recuperados com prova. O que não for guardado no momento dificilmente será reconstituído depois.
+### Voos nacionais
 
-### A prova do prejuízo
+Cinco anos para a ação de reparação (Código de Defesa do Consumidor, art. 27).
 
-Comprovantes, reservas, convites, contratos de trabalho: tudo o que demonstra o que se perdeu com o atraso.
+### Voos internacionais
 
-### O registro no aeroporto
-
-O Registro de Irregularidade de Bagagem e os protocolos no balcão da companhia são peças centrais da ação.
-
-### O prazo
-
-Em voos nacionais, cinco anos para ações de reparação. Em voos internacionais, a Convenção de Montreal fixa dois anos para os danos materiais.
+A Convenção de Montreal fixa dois anos para os danos materiais.
 
 ## Documentos
 

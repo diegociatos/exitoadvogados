@@ -3,7 +3,7 @@ slug: rescisao-indireta
 area: trabalho
 titulo: Rescisão Indireta: sair da empresa sem perder direitos
 h1: Rescisão Indireta
-descricao: Salário atrasado, FGTS não depositado, assédio, desvio de função ou trabalho perigoso. Entenda quando você pode encerrar o contrato por falta grave do.
+descricao: Salário atrasado, FGTS não depositado, assédio, desvio de função ou trabalho perigoso. Saiba quando encerrar o contrato por falta grave do empregador.
 resumo_card: Encerrar o contrato por falta grave da empresa, com todas as verbas.
 intro: Pedir demissão faz você perder a multa de 40%, o saque do FGTS e o seguro-desemprego. Quando a falta grave é da empresa, existe outro caminho: a rescisão indireta, a "justa causa do empregador".
 foto: reuniao-interna
@@ -50,21 +50,15 @@ Assédio, humilhações e ameaças justificam a rescisão indireta e, em regra, 
 - Humilhações, gritos e ameaças constantes
 - Exposição a risco sem equipamento de proteção
 
-## O que está em jogo
+## Prazos
 
-A diferença entre pedir demissão e obter a rescisão indireta equivale, em muitos casos, a vários salários.
+### Prazo para entrar com a ação
 
-### As verbas da dispensa
+Dois anos, contados do fim do contrato de trabalho (Constituição, art. 7º, XXIX).
 
-Aviso prévio, multa de 40%, saque do FGTS e seguro-desemprego ficam garantidos com o reconhecimento.
+### Período que pode ser cobrado
 
-### O risco da conversão
-
-Se a falta grave não for comprovada, o afastamento pode ser tratado como pedido de demissão. A prova precisa estar organizada antes.
-
-### A indenização adicional
-
-Faltas que também atingem a dignidade do trabalhador, como o assédio, podem gerar indenização por dano moral na mesma ação.
+Os últimos cinco anos, contados da data em que a ação é proposta.
 
 ## Documentos
 

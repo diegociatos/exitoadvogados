@@ -45,22 +45,6 @@ Execução de cédula rural, ameaça sobre a terra ou sobre máquinas, penhora d
 - Dívida rural convertida em dívida comum sem explicação
 - Várias cédulas vencendo ao mesmo tempo em bancos diferentes
 
-## O que está em jogo
-
-Uma execução rural mal conduzida pode levar a terra, as máquinas e a próxima safra. As regras especiais existem justamente para evitar isso.
-
-### A prorrogação
-
-O pedido formal, com laudo técnico, feito no tempo certo, é o que garante o direito de alongar a dívida.
-
-### A terra
-
-A pequena propriedade trabalhada pela família tem proteção constitucional contra a penhora por dívidas da atividade.
-
-### Os encargos
-
-Crédito rural tem limites próprios de encargos. Cobranças no padrão do crédito comum podem ser revistas.
-
 ## Documentos
 
 ### Cédulas de crédito rural

@@ -45,22 +45,6 @@ Consumo muito acima da média, sem mudança de hábitos, justifica pedido de rev
 - Pressão para assinar confissão de dívida ou parcelamento
 - Aviso de corte por débito antigo
 
-## O que está em jogo
-
-As cobranças de recuperação de consumo costumam ser altas, e o corte afeta diretamente a moradia.
-
-### A perícia no medidor
-
-Sem perícia técnica independente, a acusação de fraude se apoia apenas na palavra da concessionária.
-
-### O corte
-
-Limitado a débitos recentes e a um procedimento regular. Cortes indevidos geram indenização por dano moral.
-
-### A confissão de dívida
-
-Assinar um parcelamento pode ser interpretado como reconhecimento do débito. Convém analisar antes.
-
 ## Documentos
 
 ### Termo de Ocorrência e Inspeção

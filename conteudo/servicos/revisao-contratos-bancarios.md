@@ -49,22 +49,6 @@ Contratos renegociados várias vezes carregam os encargos dos anteriores. A revi
 - Tarifas com nomes genéricos como "serviços de terceiros"
 - Renegociação que aumentou a dívida em vez de reduzi-la
 
-## O que está em jogo
-
-Pequenas diferenças na taxa, ao longo de 48 ou 60 parcelas, representam valores altos. E itens embutidos no financiamento ainda sofrem incidência de juros durante todo o contrato.
-
-### A redução das parcelas
-
-Com a taxa ajustada à média de mercado, parcelas futuras podem ser recalculadas para baixo.
-
-### A devolução do que já foi pago
-
-Valores cobrados indevidamente, como tarifas proibidas e seguro imposto, podem ser restituídos, com correção.
-
-### A escolha certa das teses
-
-Discutir o que a jurisprudência já rejeitou só atrasa o processo e gera custos. O foco deve estar no que os tribunais reconhecem.
-
 ## Documentos
 
 ### Contrato completo

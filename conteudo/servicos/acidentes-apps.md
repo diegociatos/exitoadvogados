@@ -45,22 +45,6 @@ Afastamento prolongado, cirurgias, fisioterapia e limitações permanentes aumen
 - Lesão que exige afastamento do trabalho
 - Despesas médicas pagas do próprio bolso
 
-## O que está em jogo
-
-Acidentes de trânsito geram custos que continuam por meses. A reparação precisa cobrir o que já foi gasto e o que ainda virá.
-
-### Os responsáveis
-
-Incluir corretamente motorista, proprietário e plataforma amplia a garantia de recebimento.
-
-### O seguro
-
-O seguro de acidentes pessoais da plataforma pode cobrir despesas médicas e invalidez, e deve ser acionado desde logo.
-
-### A prova da corrida
-
-O registro da viagem no aplicativo é a prova de que você era passageiro. Faça capturas de tela antes que ele se perca.
-
 ## Documentos
 
 ### Registro da corrida

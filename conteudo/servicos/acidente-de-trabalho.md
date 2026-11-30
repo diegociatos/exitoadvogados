@@ -43,21 +43,15 @@ Redução permanente da capacidade, cicatriz ou limitação de movimentos podem 
 - Ausência de equipamento de proteção ou de treinamento
 - Dor ou lesão que piora com a função, sem mudança de atividade
 
-## O que está em jogo
+## Prazos
 
-A classificação correta do afastamento e a prova da responsabilidade da empresa definem direitos que se estendem por anos.
+### Prazo para entrar com a ação
 
-### A estabilidade
+Dois anos, contados do fim do contrato de trabalho (Constituição, art. 7º, XXIX).
 
-Doze meses de garantia de emprego após o fim do benefício acidentário. Sem o enquadramento correto, ela simplesmente não existe.
+### Período que pode ser cobrado
 
-### O FGTS do afastamento
-
-No benefício acidentário, a empresa continua depositando o FGTS. No benefício comum, não.
-
-### A indenização
-
-Despesas médicas, lucros cessantes, dano moral, dano estético e pensão vitalícia proporcional à perda de capacidade, conforme o caso.
+Os últimos cinco anos, contados da data em que a ação é proposta.
 
 ## Documentos
 

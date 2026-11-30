@@ -2,7 +2,7 @@
 slug: caiu-no-golpe-do-pix-o-que-fazer
 titulo: Caí no golpe do Pix: o que fazer nas primeiras horas
 h1: Caí no golpe do Pix. O que fazer agora — e quando o banco tem que devolver
-descricao: O que fazer nas primeiras horas depois de um golpe do Pix ou de uma invasão de conta, como pedir o bloqueio pelo Mecanismo Especial de Devolução e em que.
+descricao: O que fazer nas primeiras horas depois de um golpe do Pix ou de uma invasão de conta, e como pedir o bloqueio pelo Mecanismo Especial de Devolução.
 resumo: Nas fraudes bancárias, as primeiras horas decidem se o dinheiro ainda pode ser bloqueado. Depois delas, a pergunta passa a ser outra: o sistema do banco deveria ter impedido a operação?
 eyebrow: Direito do Consumidor
 area: consumidor

@@ -43,21 +43,15 @@ Meses sem depósito no extrato do FGTS significam que a multa de 40% também foi
 - Empresa pedindo para assinar recibo de valor maior do que o pago
 - Guias do seguro-desemprego não entregues
 
-## O que está em jogo
+## Prazos
 
-A rescisão é o momento em que todo o histórico do contrato é acertado. O que não entrar ali precisa ser cobrado depois — dentro do prazo.
+### Prazo para entrar com a ação
 
-### Os dois anos
+Dois anos, contados do fim do contrato de trabalho (Constituição, art. 7º, XXIX).
 
-Você tem dois anos, a partir do fim do contrato, para entrar com a ação. Depois disso, o direito se perde por completo.
+### Período que pode ser cobrado
 
-### Os cinco anos
-
-Dentro da ação, só é possível cobrar o que venceu nos cinco anos anteriores ao ajuizamento. Demorar para agir encurta esse período.
-
-### O seguro-desemprego
-
-O prazo para requerer o benefício é curto. Guia não entregue, ou entregue com erro, pode fazer o trabalhador perder parcelas.
+Os últimos cinco anos, contados da data em que a ação é proposta.
 
 ## Documentos
 

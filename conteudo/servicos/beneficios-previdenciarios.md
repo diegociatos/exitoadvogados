@@ -49,21 +49,11 @@ Escolher a regra de transição certa e a data certa para pedir pode representar
 - BPC negado por renda, com despesas altas de saúde na família
 - Pensão por morte negada ao companheiro por falta de prova da união
 
-## O que está em jogo
+## Prazos
 
-Um benefício previdenciário é renda para o resto da vida. Um erro no início se repete em todas as parcelas.
+### Revisão do benefício
 
-### Os atrasados
-
-Reconhecido o direito, o benefício é pago desde a data do requerimento original, com correção.
-
-### O valor permanente
-
-A revisão do cálculo altera todas as parcelas futuras, não apenas as passadas.
-
-### A data do pedido
-
-Fazer um novo pedido sem orientação pode mudar a data de início e reduzir os atrasados.
+Dez anos para pedir a revisão do ato de concessão (Lei 8.213/1991, art. 103).
 
 ## Documentos
 

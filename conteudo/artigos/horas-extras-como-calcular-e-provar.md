@@ -3,7 +3,7 @@ slug: horas-extras-como-calcular-e-provar
 titulo: Horas extras: como calcular e como provar | Êxito Advogados
 h1: Horas extras: como calcular, como provar e quanto isso soma
 descricao: O cálculo da hora extra com adicional de 50%, os reflexos em férias, 13º, descanso semanal e FGTS.
-resumo: O valor da hora extra é a parte menor da conta. O que faz a diferença são os reflexos — e eles se acumulam em cinco anos de contrato de uma forma que costuma surpreender quem nunca fez o cálculo.
+resumo: O valor da hora extra é a parte menor da conta. O que faz a diferença são os reflexos — e eles se acumulam ao longo de até cinco anos de contrato.
 eyebrow: Direitos do Trabalhador
 area: trabalho
 tese: horas-extras

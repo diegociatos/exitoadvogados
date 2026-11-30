@@ -45,21 +45,11 @@ Atraso em financiamento de veículo exige ação rápida: há prazo curto para p
 - Dívida que cresceu muito além do valor contratado
 - Acordo proposto pelo banco com entrada impossível de pagar
 
-## O que está em jogo
+## Prazos
 
-A execução avança por conta própria: sem defesa, os bloqueios se repetem e os bens são levados a leilão.
+### Embargos à execução
 
-### O prazo de defesa
-
-Quinze dias para embargar. É nesse momento que se discutem juros, encargos e o próprio valor cobrado.
-
-### O que é protegido
-
-Salário, aposentadoria, poupança até quarenta salários mínimos e o imóvel de moradia da família têm proteção legal contra a penhora.
-
-### A negociação
-
-Um banco que sabe que a cobrança será contestada com fundamento costuma aceitar condições que não ofereceria a quem não se defendeu.
+Quinze dias úteis, contados da juntada do mandado de citação (Código de Processo Civil, art. 915).
 
 ## Documentos
 

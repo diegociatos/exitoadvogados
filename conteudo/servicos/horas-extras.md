@@ -5,7 +5,7 @@ titulo: Horas Extras Não Pagas: como calcular e cobrar
 h1: Horas Extras
 descricao: Trabalhou além da jornada e não recebeu? Entenda o adicional mínimo de 50%, os reflexos em férias, 13º e FGTS.
 resumo_card: Jornada real além do ponto, banco de horas irregular e intervalos.
-intro: Hora extra não paga raramente é só a hora. Ela reflete em férias, 13º, FGTS e aviso prévio — e cinco anos de reflexos somam valores que surpreendem.
+intro: Hora extra não paga raramente é só a hora. Ela reflete em férias, 13º, FGTS e aviso prévio — e a cobrança alcança os últimos cinco anos do contrato.
 foto: equipe-trabalhando
 relacionados: verbas-rescisorias, assedio-moral
 artigos: horas-extras-como-calcular-e-provar
@@ -45,21 +45,15 @@ Intervalo de uma hora que, na prática, durava quinze minutos gera direito ao pa
 - Banco de horas sem extrato ou sem compensação
 - Cargo de "gerente" sem poder real de gestão, usado para não pagar extras
 
-## O que está em jogo
+## Prazos
 
-As horas extras se acumulam em silêncio. Cinco anos de jornada estendida, com reflexos, representam uma parte relevante da renda do período.
+### Prazo para entrar com a ação
 
-### O prazo
+Dois anos, contados do fim do contrato de trabalho (Constituição, art. 7º, XXIX).
 
-Só podem ser cobrados os últimos cinco anos, contados do ajuizamento, e a ação deve ser proposta até dois anos após a saída.
+### Período que pode ser cobrado
 
-### Os reflexos
-
-Férias, 13º, descanso semanal, aviso prévio e FGTS são recalculados com as horas extras habituais.
-
-### A prova
-
-Mensagens, e-mails enviados fora do horário, registros de acesso a sistemas e testemunhas demonstram a jornada real.
+Os últimos cinco anos, contados da data em que a ação é proposta.
 
 ## Documentos
 

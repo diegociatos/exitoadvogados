@@ -2,7 +2,7 @@
 slug: danos-morais-como-e-calculado
 titulo: Dano moral: como o valor é calculado e quando cabe
 h1: Dano moral: quanto vale e quando realmente cabe
-descricao: O que diferencia dano moral de mero aborrecimento, quais situações geram dano presumido, como o juiz chega ao valor da indenização e por que promessas de.
+descricao: O que diferencia dano moral de mero aborrecimento, quais situações geram dano presumido, e como o juiz chega ao valor da indenização.
 resumo: Não existe tabela de dano moral no Brasil. Existem critérios — e entender quais são evita dois erros caros: processar por aborrecimento e aceitar acordo abaixo do que o caso vale.
 eyebrow: Indenizações
 area: indenizacoes

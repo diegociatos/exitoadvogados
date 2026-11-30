@@ -4,8 +4,8 @@ area: financeiro
 titulo: Consignado indevido no INSS: cancelar e pedir devolução
 h1: Empréstimo Consignado Indevido
 descricao: Descontos no benefício do INSS por empréstimo que você não fez, cartão de crédito consignado vendido como empréstimo.
-resumo_card: Descontos no benefício que você não autorizou, com devolução em dobro.
-intro: Se aparece no seu extrato do INSS um desconto que você não reconhece, ele pode ser cancelado — e o que foi descontado, devolvido em dobro. O primeiro passo é descobrir de onde ele vem.
+resumo_card: Descontos no benefício que você não autorizou: como contestar e pedir o cancelamento.
+intro: Se aparece no seu extrato do INSS um desconto que você não reconhece, ele pode ser contestado e cancelado. O primeiro passo é descobrir de onde ele vem.
 foto: atendimento-cliente
 relacionados: superendividamento, tarifas-bancarias, revisao-contratos-bancarios
 artigos: descontos-associacao-beneficio-inss
@@ -48,22 +48,6 @@ Um valor depositado na sua conta sem que você tenha pedido pode ser o início d
 - Mensalidade de associação ou sindicato que você não conhece
 - Dinheiro depositado na conta sem ter sido pedido
 - Ligações oferecendo empréstimo com dados seus que você não passou
-
-## O que está em jogo
-
-Pequenos descontos mensais, somados por anos, representam uma parte relevante do benefício — que é, muitas vezes, a única renda da família.
-
-### A devolução em dobro
-
-Os valores descontados indevidamente podem ser devolvidos em dobro, com correção.
-
-### O fim do desconto
-
-É possível pedir que o desconto seja suspenso logo no início do processo, sem esperar o julgamento.
-
-### O dinheiro depositado
-
-Se um valor foi depositado sem contratação, a devolução ao banco precisa ser feita da forma correta, para não ser interpretada como aceitação do contrato.
 
 ## Documentos
 

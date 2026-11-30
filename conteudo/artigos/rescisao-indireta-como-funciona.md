@@ -15,7 +15,7 @@ cta_titulo: Está pensando em sair por causa de algo que a empresa fez?
 cta_texto: Não peça demissão antes de conversar. Envie o extrato do FGTS, os contracheques e o que documenta a falta da empresa. A equipe diz, com franqueza, se o caso sustenta a rescisão indireta.
 ---
 
-Pedir demissão custa caro. Quem sai por iniciativa própria perde o aviso prévio, a multa de 40% do FGTS, o direito de sacar o fundo e o seguro-desemprego. Em um contrato de alguns anos, isso significa vários salários.
+Pedir demissão custa caro. Quem sai por iniciativa própria perde o aviso prévio, a multa de 40% do FGTS, o direito de sacar o fundo e o seguro-desemprego. Em um contrato de alguns anos, isso significa abrir mão de verbas que a lei garante na dispensa.
 
 Por isso existe a **rescisão indireta**, prevista no art. 483 da CLT: quando quem comete a falta grave é o **empregador**, o trabalhador pode pedir à Justiça o fim do contrato recebendo exatamente como se tivesse sido dispensado sem justa causa.
 

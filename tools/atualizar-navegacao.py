@@ -150,7 +150,7 @@ for caminho in sorted(glob.glob('**/*.html', recursive=True)):
                lambda m: rodape_servicos(p), t, count=1, flags=re.S)
     t = t.replace(BRAND_ANTIGO, BRAND_NOVO)
 
-    t = re.sub(r'(<select name="area"[^>]*>).*?(</select>)',
+    t = re.sub(r'(<select name="(?:area|servico)"[^>]*>).*?(</select>)',
                lambda m: m.group(1) + opcoes() + m.group(2), t, flags=re.S)
 
     if rel == 'index.html':

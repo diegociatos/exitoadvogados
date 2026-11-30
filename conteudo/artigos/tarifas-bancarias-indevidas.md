@@ -15,7 +15,7 @@ cta_titulo: Paga tarifas que nunca contratou?
 cta_texto: Separe os extratos dos últimos meses com as tarifas e os débitos de seguro marcados. A equipe identifica o que é cobrança indevida e quanto pode ser devolvido.
 ---
 
-Tarifas bancárias são pequenas o bastante para passar despercebidas e regulares o bastante para somar muito. Vinte ou trinta reais por mês, durante cinco anos, em uma família com três contas, chegam a um valor que surpreende quando é somado.
+Tarifas bancárias são pequenas o bastante para passar despercebidas e regulares o bastante para somar muito. Vinte ou trinta reais por mês, durante cinco anos, em uma família com três contas, se acumulam ao longo do tempo.
 
 A boa notícia é que boa parte dessas cobranças depende de algo que, em muitos casos, nunca aconteceu: **contratação consciente**.
 

@@ -47,22 +47,6 @@ Reajustes muito acima dos índices, sem justificativa atuarial, podem ser revist
 - Limitação do número de sessões de terapia
 - Plano cancelado durante internação ou tratamento de câncer
 
-## O que está em jogo
-
-Em saúde, o tempo é parte do dano. Um tratamento autorizado tarde pode já não ter o mesmo efeito.
-
-### A liminar
-
-Com a documentação certa, a decisão costuma sair em poucos dias, e casos gravíssimos podem ser levados ao plantão judiciário.
-
-### O relatório médico
-
-É a peça central. Precisa explicar o diagnóstico, por que aquele tratamento é necessário, por que as alternativas não servem e qual o risco da demora.
-
-### O reembolso
-
-Quem pagou do próprio bolso porque o plano negou pode pedir o reembolso integral e, conforme o caso, indenização.
-
 ## Documentos
 
 ### Pedido e relatório médico

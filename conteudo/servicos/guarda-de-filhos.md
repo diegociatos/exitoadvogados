@@ -43,22 +43,6 @@ Negligência, violência, uso de drogas ou exposição a situação perigosa jus
 - Falas depreciativas sobre o outro genitor na frente da criança
 - Decisões sobre escola ou saúde tomadas por um só
 
-## O que está em jogo
-
-O que se decide na guarda define o tempo e a qualidade da relação com o filho pelos próximos anos.
-
-### A rotina da criança
-
-Um plano de convivência detalhado — dias, horários, feriados, férias, aniversários — evita discussões semanais e protege a criança de ficar no meio do conflito.
-
-### A alienação parental
-
-Afastar a criança do outro genitor por meio de manipulação é conduta prevista em lei própria. As medidas vão de advertência e acompanhamento psicológico até a alteração da guarda.
-
-### A mudança de cidade
-
-Mudar com o filho sem acordo pode ser considerado ato de alienação e, dependendo do caso, levar à revisão da guarda. Mudanças precisam ser planejadas e formalizadas.
-
 ## Documentos
 
 ### Certidão de nascimento
