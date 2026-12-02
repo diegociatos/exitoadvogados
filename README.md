@@ -73,10 +73,10 @@ gerador de artigos também atualiza a listagem do blog e os três artigos em des
 
 ## Cuidados ao editar
 
-**`css/enhance.v3.css` precisa ser o último stylesheet do `<head>`.** Ele sobrescreve `style.css` e
+**`css/enhance.v4.css` precisa ser o último stylesheet do `<head>`.** Ele sobrescreve `style.css` e
 `landing.css` de propósito. As páginas geradas já saem na ordem certa.
 
-**O hero da home** (classes `hx-` no fim de `css/enhance.v3.css` e `js/hero.js`) lista oito situações que levam
+**O hero da home** (classes `hx-` no fim de `css/enhance.v4.css` e `js/hero.js`) lista oito situações que levam
 direto às páginas de serviço. Ao renomear ou criar serviços, confira os links dessas situações na `index.html`.
 
 **Imagens são servidas em `.webp`.** Os PNGs em `images/` são os originais de alta resolução,

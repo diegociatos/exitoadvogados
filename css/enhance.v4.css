@@ -1160,3 +1160,7 @@ html,
   .hx-actions{flex-direction:column;align-items:stretch;gap:6px}
   .hx-link{justify-content:center}
 }
+
+/* Imagens com width/height no HTML e sem height:auto no CSS ficavam deformadas: a foto da seção
+   "Escritório boutique" (3:2) saía esticada na vertical e o logo do rodapé (3:1) saía quase quadrado. */
+.photo-card img,.footer-logo{height:auto}
