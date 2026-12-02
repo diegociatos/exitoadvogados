@@ -45,34 +45,30 @@ if (footer && !footer.classList.contains('footer-organized')) {
   }
 }
 
-const articleThemes = [
-  { key: 'patrimonio', label: 'Patrimônio', terms: ['inventario', 'usucapiao', 'regularizacao', 'imobiliario'] },
-  { key: 'financeiro', label: 'Financeiro', terms: ['dividas', 'bancarias', 'contratos-bancarios', 'consignado', 'tarifas', 'produtor-rural'] },
-  { key: 'previdencia', label: 'Previdência', terms: ['previdenciarios', 'limbo', 'rescisao'] },
-  { key: 'saude', label: 'Saúde &amp; Direitos', terms: ['saude', 'consumidor'] },
-  { key: 'indenizacoes', label: 'Indenizações', terms: ['acidentes', 'cemig', 'copasa', 'danos-eletricos'] }
-];
-
+// Capa dos cards de artigo. A categoria vem do rótulo que o próprio card já traz
+// (gerado a partir do campo `eyebrow` do artigo); antes era adivinhada pelo endereço
+// e caía em "Patrimônio" para qualquer tema desconhecido.
 document.querySelectorAll('.article-card').forEach(card => {
   if (card.querySelector('.article-cover')) return;
 
-  const href = (card.getAttribute('href') || '').toLowerCase();
   const title = card.querySelector('h3')?.textContent?.trim() || 'Artigo jurídico';
-  const theme = articleThemes.find(item => item.terms.some(term => href.includes(term))) || articleThemes[0];
-
-  card.dataset.cover = theme.key;
-  card.insertAdjacentHTML('afterbegin', `
-    <div class="article-cover" aria-hidden="true">
-      <span class="article-cover-kicker">${theme.label}</span>
-      <strong class="article-cover-title">${title.split(':')[0]}</strong>
-    </div>
-  `);
+  const rotulo = card.querySelector('.eyebrow')?.textContent?.trim() || 'Artigo';
+  const kicker = document.createElement('span');
+  kicker.className = 'article-cover-kicker';
+  kicker.textContent = rotulo;
+  const capa = document.createElement('div');
+  capa.className = 'article-cover';
+  capa.setAttribute('aria-hidden', 'true');
+  const titulo = document.createElement('strong');
+  titulo.className = 'article-cover-title';
+  titulo.textContent = title.split(':')[0];
+  capa.append(kicker, titulo);
+  card.prepend(capa);
 
   if (!card.querySelector('.article-meta')) {
     card.insertAdjacentHTML('beforeend', `
       <div class="article-meta">
         <span>Guia prático</span>
-        <span>5 min</span>
         <b>Ler artigo</b>
       </div>
     `);
@@ -92,18 +88,21 @@ if (isBlogIndex && blogCards.length > 12) {
         <div>
           <span class="eyebrow">Biblioteca jurídica</span>
           <h2>Conteúdos para entender o risco antes de decidir.</h2>
-          <p>Uma curadoria de temas recorrentes em patrimônio, recuperação financeira, previdência, saúde e indenizações, organizada para ajudar o visitante a reconhecer o problema e procurar orientação no momento certo.</p>
+          <p>Uma curadoria de temas recorrentes em família, trabalho, consumo, dívidas, previdência, saúde, patrimônio e indenizações, organizada para ajudar o visitante a reconhecer o problema e procurar orientação no momento certo.</p>
         </div>
         <div class="blog-stats" aria-label="Resumo do blog">
           <div class="blog-stat"><strong>${blogCards.length}</strong><span>artigos publicados</span></div>
-          <div class="blog-stat"><strong>5</strong><span>áreas jurídicas</span></div>
+          <div class="blog-stat"><strong>8</strong><span>áreas jurídicas</span></div>
         </div>
       </div>
       <div class="blog-topic-bar" aria-label="Temas do blog">
-        <span class="blog-topic">Patrimônio</span>
+        <span class="blog-topic">Família e Sucessões</span>
+        <span class="blog-topic">Trabalho</span>
+        <span class="blog-topic">Consumidor</span>
         <span class="blog-topic">Financeiro</span>
         <span class="blog-topic">Previdência</span>
         <span class="blog-topic">Saúde &amp; Direitos</span>
+        <span class="blog-topic">Patrimônio</span>
         <span class="blog-topic">Indenizações</span>
       </div>
     `);

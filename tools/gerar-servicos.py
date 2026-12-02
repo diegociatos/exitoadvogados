@@ -219,8 +219,8 @@ def montar(meta, corpo, servicos):
     artigos_html = ''
     if meta.get('artigos'):
         cards = ''.join('<a class="article-card" href="../blog/%s.html">'
-                        '<span class="eyebrow">Artigo</span><h3>%s</h3></a>'
-                        % (a, esc(_titulo_artigo(a))) for a in meta['artigos'])
+                        '<span class="eyebrow">%s</span><h3>%s</h3></a>'
+                        % (a, esc(_eyebrow_artigo(a)), esc(_titulo_artigo(a))) for a in meta['artigos'])
         artigos_html = ('<section class="section"><div class="container">'
                         '<div class="section-head"><span class="eyebrow">Leia antes de decidir</span>'
                         '<h2>Conteúdo sobre este tema.</h2></div>'
@@ -243,6 +243,7 @@ def montar(meta, corpo, servicos):
 
 
 _cache_artigos = {}
+_cache_eyebrow = {}
 
 
 def _titulo_artigo(slug):
@@ -250,7 +251,18 @@ def _titulo_artigo(slug):
         for c in glob.glob('conteudo/artigos/*.md'):
             m, _ = ler(c)
             _cache_artigos[m['slug']] = m['h1']
+            _cache_eyebrow[m['slug']] = m.get('eyebrow', 'Artigo')
+    if slug not in _cache_artigos and os.path.exists('blog/%s.html' % slug):
+        # artigo escrito a mao, fora de conteudo/: usa o <h1> da propria pagina
+        h1 = re.search(r'<h1[^>]*>(.*?)</h1>', open('blog/%s.html' % slug, encoding='utf-8').read(), re.S)
+        if h1:
+            _cache_artigos[slug] = html.unescape(re.sub(r'<[^>]+>', '', h1.group(1)))
     return _cache_artigos.get(slug, slug.replace('-', ' ').capitalize())
+
+
+def _eyebrow_artigo(slug):
+    _titulo_artigo(slug)
+    return _cache_eyebrow.get(slug, 'Artigo')
 
 
 def main():

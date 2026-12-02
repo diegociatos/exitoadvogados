@@ -6,6 +6,7 @@ descricao: A Lei 15.371/2026 amplia a licença-paternidade para 10, 15 e 20 dias
 resumo: A licença de 5 dias vai acabar — mas não agora. A lei nova escalona o aumento entre 2027 e 2029, cria um benefício previdenciário próprio e protege o pai contra a demissão durante e logo após o afastamento.
 eyebrow: Direitos do Trabalhador
 area: trabalho
+tese: trabalho
 assunto: Licença-paternidade e salário-paternidade na Lei 15.371/2026
 publicado: 2026-10-03
 atualizado: 2026-10-03

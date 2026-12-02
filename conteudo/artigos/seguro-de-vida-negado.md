@@ -6,6 +6,7 @@ descricao: As negativas mais comuns de seguro de vida — doença preexistente, 
 resumo: A doença preexistente é a desculpa mais usada para negar o seguro — e uma das mais derrubadas na Justiça. Se a seguradora não pediu exames na contratação, em regra não pode alegar depois.
 eyebrow: Direito do Consumidor
 area: consumidor
+tese: consumidor
 assunto: Negativa de indenização em seguro de vida
 publicado: 2026-11-29
 atualizado: 2026-11-29

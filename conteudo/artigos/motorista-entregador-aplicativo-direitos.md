@@ -6,6 +6,7 @@ descricao: O que já está garantido a quem trabalha por aplicativo — INSS, ac
 resumo: Enquanto o Congresso discute a regulamentação, quem roda todo dia convive com três problemas concretos: ficar sem cobertura do INSS, se acidentar sem saber a quem recorrer e ter a conta bloqueada de um dia para o outro.
 eyebrow: Direitos do Trabalhador
 area: trabalho
+tese: trabalho
 assunto: Direitos de motoristas e entregadores de aplicativo
 publicado: 2026-10-03
 atualizado: 2026-10-03

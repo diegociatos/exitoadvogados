@@ -128,6 +128,8 @@ base = open('index.html', encoding='utf-8').read()
 CABECA = re.search(r'<header class="topbar">.*?</header>', base, re.S).group(0)
 RODAPE = re.search(r'<footer class="footer">.*?</footer>', base, re.S).group(0)
 CAUDA = base[base.index('</footer>') + len('</footer>'):]
+# o script do hero so existe na home
+CAUDA = CAUDA.replace('<script src="js/hero.js" defer></script>', '')
 for a, b in [('href="index.html"', 'href="../index.html"'),
              ('href="index.html#', 'href="../index.html#'),
              ('href="teses/', 'href="../teses/'),
@@ -236,8 +238,9 @@ def montar(meta, corpo_md, todos):
     relacionados = ''
     if rel:
         cards = ''.join(
-            '<a class="article-card" href="%s.html"><span class="eyebrow">Artigo</span>'
-            '<h3>%s</h3><p>%s</p></a>' % (r['slug'], esc(r['h1']), esc(r['descricao']))
+            '<a class="article-card" href="%s.html"><span class="eyebrow">%s</span>'
+            '<h3>%s</h3><p>%s</p></a>' % (r['slug'], esc(r.get('eyebrow', 'Artigo')), esc(r['h1']),
+                                          esc(r['descricao']))
             for r in rel)
         relacionados = ('<section class="section"><div class="container">'
                         '<div class="section-head"><span class="eyebrow">Continue lendo</span>'
@@ -305,6 +308,32 @@ def atualizar_indice(artigos):
         print('index.html: secao de artigos com os %d mais recentes' % len(recentes))
 
 
+def completar_relacionados(artigos, maximo=3):
+    """Faz os "relacionados" valerem nos dois sentidos.
+
+    Se A cita B e B nao cita A, B passa a citar A (enquanto tiver menos de `maximo`).
+    Assim nenhum artigo fica sem link vindo de outro artigo. So mexe na pagina
+    gerada: os arquivos .md continuam com o que foi escrito a mao.
+    """
+    por_slug = {a['slug']: a for a in artigos}
+    for a in artigos:
+        a['relacionados'] = [r for r in a.get('relacionados', []) if r in por_slug and r != a['slug']]
+    for a in sorted(artigos, key=lambda m: m['slug']):
+        for r in list(a['relacionados']):
+            alvo = por_slug[r]
+            if a['slug'] not in alvo['relacionados'] and len(alvo['relacionados']) < maximo:
+                alvo['relacionados'].append(a['slug'])
+    # quem ainda nao e citado por ninguem entra nos relacionados de um artigo da mesma area
+    citados = {r for a in artigos for r in a['relacionados']}
+    for orfao in sorted((a for a in artigos if a['slug'] not in citados), key=lambda m: m['slug']):
+        vizinhos = sorted((a for a in artigos if a['area'] == orfao['area'] and a is not orfao
+                           and len(a['relacionados']) < maximo
+                           and orfao['slug'] not in a['relacionados']),
+                          key=lambda m: (len(m['relacionados']), m['slug']))
+        if vizinhos:
+            vizinhos[0]['relacionados'].append(orfao['slug'])
+
+
 def main():
     caminhos = sorted(glob.glob('conteudo/artigos/*.md'))
     if not caminhos:
@@ -314,6 +343,7 @@ def main():
         meta, corpo = ler(c)
         meta['_corpo'] = corpo
         artigos.append(meta)
+    completar_relacionados(artigos)
     for meta in artigos:
         pagina = montar(meta, meta['_corpo'], artigos)
         destino = 'blog/%s.html' % meta['slug']
